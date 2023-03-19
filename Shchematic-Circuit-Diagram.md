@@ -15,3 +15,13 @@ The Other Embedded power rails are as follows...
 ![Power Status Indicator Cuircuit](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PowerStatusLED.png?raw=true)
 
 An RGB LED is provided. Using the Vf for switching the colors.
+
+## Amanero Combo384 USB-I2S Interface Slot
+![Amanero Combo384 Slot](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_AmaneroCombo384Slot.png?raw=true)
+
+This slot is provided for USB-Audio Input. If the DSD stream comes, the mute function should be activated.
+
+## Raspberry-Pi 40P Slot
+![Raspberry-Pi Slot](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_RaspberryPiSolot.png?raw=true)
+
+A debug header for the serial console is provided. Use the TTL-232R-3V3 an FTDI USB-UART Cable for this purpose.

@@ -14,4 +14,4 @@ The Other Embedded power rails are as follows...
 ## Power Status Indicator
 ![Power Status Indicator Cuircuit](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PowerStatusLED.png?raw=true)
 
-An RGB LED is provided. Using only the Vf difference and resistors to switch the colors.
+An RGB LED is provided. Using the Vf for switching the colors.

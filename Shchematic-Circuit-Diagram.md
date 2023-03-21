@@ -12,14 +12,28 @@ The Other Embedded power rails are as follows...
 * U8 SMPS for -5V negative power supply
 
 ## Power Status Indicator
+Indicates the power status of Raspberry-Pi and the Audio Muting functions.
+
 ![Power Status Indicator Cuircuit](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PowerStatusLED.png?raw=true)
 
-An RGB LED is provided. Using the Vf for switching the colors.
+ An RGB LED is provided. Using the Vf for switching the colors.
 
 ## Amanero Combo384 USB-I2S Interface Slot
-![Amanero Combo384 Slot](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_AmaneroCombo384Slot.png?raw=true)
+This slot is I<sup>2</sup>S Input provided for USB-Audio Source.
 
-This slot is provided for USB-Audio Input. If the DSD stream comes, the mute function should be activated.
+![Amanero Input CIrcuitt](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_AmaneroCombo384Slot.png?raw=true)
+
+You will find various Amanero-compatible USB-Audio Interface boards at Ali-Express. Such as follows...
+
+| Board Type  | Picture |
+| ------------- | ------------- |
+| Amanero Combo384 (Original)|![Amanero Combo384 Slot](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/amaneo.jpg?raw=true?raw=true)  |
+| xMOS Only  |![xMOS ONLY](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/xmos.jpg?raw=true)|
+| xMOS + CPLD |![xMOS + CPLD](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/xmos2.jpg?raw=true)|
+| BRAVO Chip (A) |![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/bravo.jpg?raw=true)|
+| BRAVO Chip (B) |![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Brovo2.jpg?raw=true)|
+
+If the DSD stream comes, the mute function should be activated.
 
 ## Raspberry-Pi 40P Slot
 ![Raspberry-Pi Slot](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_RaspberryPiSolot.png?raw=true)

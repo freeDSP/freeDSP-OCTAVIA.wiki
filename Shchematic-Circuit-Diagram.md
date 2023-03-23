@@ -41,5 +41,5 @@ If the DSD stream comes, the mute function should be activated.
 A debug header for the serial console is provided. Use the TTL-232R-3V3 an FTDI USB-UART Cable for this purpose.
 
 # Source Select Switch
-An AUX-ADC was used for this purpose. Tapped Voltage divider and rotary switch make a digital look and feel, but the source selection should have been done with ADC value stabilization and applied the "look-up-table" processing for driving the MUX prepared for the Audio source selection.
+An AUX-ADC was used for this purpose. Tapped Voltage divider and rotary switch make a digital look and feel, but the actual source selection should have been done with ADC value stabilization and applied the "look-up-table" processing for driving the MUX prepared for the Audio source selection. There are 5 levels of this control voltage.
 

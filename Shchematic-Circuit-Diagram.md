@@ -1,4 +1,4 @@
-# Circuit Diagram
+# Circuit Design
 ## Power Supply Section
 ![Powser Supply Block](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PSU.png?raw=true)
 
@@ -39,3 +39,7 @@ If the DSD stream comes, the mute function should be activated.
 ![Raspberry-Pi Slot](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_RaspberryPiSolot.png?raw=true)
 
 A debug header for the serial console is provided. Use the TTL-232R-3V3 an FTDI USB-UART Cable for this purpose.
+
+# Source Select Switch
+An AUX-ADC was used for this purpose. Tapped Voltage divider and rotary switch make a digital look and feel, but the source selection should have been done with ADC value stabilization and applied the "look-up-table" processing for driving the MUX prepared for the Audio source selection.
+

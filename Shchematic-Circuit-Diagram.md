@@ -48,6 +48,14 @@ A debug header for the serial console is provided. Use the TTL-232R-3V3 an FTDI 
 
 A DSP-Reset button SW7 is provided. This action also applied to the DAC soft MUTE.
 
+## Configure EEPROM and USBi
+This board uses I2C for USBi and Raspberry-Pi access.
+
+![Configuration nterfaces](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/EEPROM-I2C-USBi.png?raw=true)
+
+SPI SOIC or DIP8 package EEPROM is available for DSP's self boot Configuration. SW4 is an option for a selectable A/B boot feature(you need to remove R43 before populating). 
+During you connect the USBi, Raspberry-Pi's I2C bus will be disconnected automatically.
+
 ## S/PDIF Input
 Switchless Optical and Coaxial S/PDIF Inputs are provided.
 

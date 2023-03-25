@@ -1,3 +1,5 @@
+**[FreeDSP OCTAVIA version 0.1 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/raw/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_0v1_Schematic.pdf)**
+
 # Circuit Design
 ## Power Supply Section
 ![Powser Supply Block](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PSU.png?raw=true)

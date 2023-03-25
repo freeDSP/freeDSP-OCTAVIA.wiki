@@ -11,7 +11,7 @@ The Other Embedded power rails are as follows...
 * U7 as an Analog +3.3V series regulator
 * U8 SMPS for -5V negative power supply
 
-＃## Power Status Indicator
+### Power Status Indicator
 Indicates the power status of Raspberry-Pi and the Audio Muting functions.
 
 ![Power Status Indicator Cuircuit](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PowerStatusLED.png?raw=true)

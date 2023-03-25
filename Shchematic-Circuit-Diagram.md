@@ -69,21 +69,7 @@ An AUX5-ADC was used for this purpose.
 
 Tapped Voltage divider and the rotary switch will make a digital look and feel, but the actual source selection should have been done with ADC value stabilization and applied the "look-up-table" processing for driving the MUX prepared for the Audio source selection. There are four levels of this control voltage plus you can tie it down to GND when the USB_MUTE == ON. The source Indicator LEDs header J13 is provided.
 
-## 24bit ADC Input
-A PCM1808 ADC is provided for the FM-Tuner or Tape-Deck such as legacy input sources.
-![24bit ADC](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/24bitADC.png?raw=true)
-
-This chip can run better SNR performance in 48kHz sampling frequency.
-
-## Extra I2S Input
-![Extra I2S](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Extra-I2S_Input.png?raw=true)
-
-Header J3 is provided for the connection of the High-Quality extra ADC board. This was intended to add a feature of the Phono Input Board. You can use the following power rails...
-* +3.3V
-* +5V
-* -5V
-
-## Mater Clock Generator and Driver
+### Mater Clock Generator and Driver
 A 512fs TCXO for 48kHz is provided. This enables to design capability of the External 96kHz Sampling ADC board.
 
 ![Master Clock Section](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/MasterClockDriver.png?raw=true)
@@ -91,7 +77,7 @@ A 512fs TCXO for 48kHz is provided. This enables to design capability of the Ext
 The fan-out capability of DSP is limited. So the U15 drives the onboard ADC/DACs and the optional external ADC board.
 
 
-## AUX-ADC Pots
+### AUX-ADC Pots
 ![POTS](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/AUX-ADC_Pots.png?raw=true)
 
 AUX0 through AUX4 will be useful for Analog-like control such as follows...
@@ -100,12 +86,27 @@ AUX0 through AUX4 will be useful for Analog-like control such as follows...
 
 Header J1 is provided. If you want to use external Pots, remove the onboard pots and connect them to the external pots.
 
-## LED Indicators
+### LED Indicators
 Two LED indicators are provided
 
 ![LED Indicator](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/LED-Indicators.png?raw=true) 
 
 MP6 and MP7 can control these LEDs. This was intended to use of Input Singal Indicator or Clipping Indicator.
+
+### Extra I2S Input
+![Extra I2S](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Extra-I2S_Input.png?raw=true)
+
+Header J3 is provided for the connection of the High-Quality extra ADC board. This was intended to add a feature of the Phono Input Board. You can use the following power rails...
+* +3.3V
+* +5V
+* -5V
+
+
+## 24bit ADC Input
+A PCM1808 ADC is provided for the FM-Tuner or Tape-Deck such as legacy input sources.
+![24bit ADC](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/24bitADC.png?raw=true)
+
+This chip can run better SNR performance in 48kHz sampling frequency.
 
 # Output Section
 

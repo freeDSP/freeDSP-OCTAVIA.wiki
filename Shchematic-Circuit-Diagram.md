@@ -48,7 +48,7 @@ A debug header for the serial console is provided. Use the TTL-232R-3V3 an FTDI 
 
 A DSP-Reset button SW7 is provided. This action also applied to the DAC soft MUTE.
 
-### Configure EEPROM and USBi
+### Configure EEPROM and USBi Connector
 This board uses I2C (address==0x70) for USBi and Raspberry-Pi access.
 
 ![Configuration nterfaces](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/EEPROM-I2C-USBi.png?raw=true)

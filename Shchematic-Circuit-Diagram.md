@@ -55,7 +55,7 @@ This board uses I2C (address==0x70) for USBi and Raspberry-Pi access.
 
 ![Configuration nterfaces](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/EEPROM-I2C-USBi.png?raw=true)
 
-SPI SOIC or DIP8 package EEPROM is available for DSP's self boot Configuration. SW4 is an option for a selectable A/B boot feature(you need to remove R43 before populating). 
+SOIC or DIP8 package SPI EEPROM is available for DSP's self boot Configuration. SW4 is an option for a selectable A/B boot feature(you need to remove R43 before populating). 
 During you connect the USBi, Raspberry-Pi's I2C bus will be disconnected automatically.
 
 ### S/PDIF Input
@@ -71,7 +71,7 @@ An AUX5-ADC was used for this purpose.
 
 Tapped Voltage divider and the rotary switch will make a digital look and feel, but the actual source selection should have been done with ADC value stabilization and applied the "look-up-table" processing for driving the MUX prepared for the Audio source selection. There are four levels of this control voltage plus you can tie it down to GND when the USB_MUTE == ON. The source Indicator LEDs header J13 is provided.
 
-### Mater Clock Generator and Driver
+### Master Clock Generator and Driver
 A 512fs TCXO for 48kHz is provided. This enables to design capability of the External 96kHz Sampling ADC board.
 
 ![Master Clock Section](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/MasterClockDriver.png?raw=true)

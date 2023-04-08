@@ -116,7 +116,7 @@ TI's PCM5102A/PCM5101A/PCM5100A are available for the D/A conversion of Output A
 ## Defalut Configuration
 ![DAC and Output](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DAC_Output.png?raw=true)
 
-High-quality full-balance line driver OPA1632R is used for the Differential RCA output or Balanced header output. Of course, you can bypass OPA1632R chip for the simple unbalanced output configuration. Each output has a power-on and Power-off muting circuit to eliminate pops during the main power transition.
+High-quality full-balance line driver OPA1632R is used for each Differential RCA output or Balanced header output. Of course, you can bypass OPA1632R chip for the simple unbalanced output configuration. Each output has a power-on and Power-off muting circuit to eliminate pops during the main power transition.
 
 The Following diagrams are examples of each configuration. 
 

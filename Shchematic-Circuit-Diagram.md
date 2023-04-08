@@ -40,7 +40,7 @@ If the DSD stream comes, the mute function should be activated.
 ## Raspberry-Pi 40P Slot
 ![Raspberry-Pi Slot](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_RaspberryPiSolot.png?raw=true)
 
-A debug header for the serial console is provided. Use the TTL-232R-3V3 an FTDI USB-UART Cable for this purpose. GPIO17 or GPIO26 can detect the power switch SW3 and shutdown/restart button SW1 status. You need to implement a shutdown sequence when the ideal port is tied down to low. 
+A debug header J4 for the serial console is provided. Use the TTL-232R-3V3 an FTDI USB-UART Cable for this purpose. GPIO17 or GPIO26 can detect the power switch SW3 and shutdown/restart button SW1 status. You need to implement a shutdown sequence when the ideal port is tied down to low. 
 
 
 # DSP Part
@@ -48,14 +48,14 @@ A debug header for the serial console is provided. Use the TTL-232R-3V3 an FTDI 
 ### DSP Reset
 ![DSP-RESET](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-ResetButton.png?raw=true)
 
-A DSP-Reset button SW7 is provided. This action also applied to the DAC soft MUTE.
+A DSP-Reset button SW7 is provided. This action also applied to the DAC soft MUTE (i.e. XSMT).
 
 ### Configure EEPROM and USBi Connector
 This board uses I2C (address==0x70) for USBi and Raspberry-Pi access.
 
 ![Configuration nterfaces](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/EEPROM-I2C-USBi.png?raw=true)
 
-SOIC or DIP8 package SPI EEPROM is available for DSP's self boot Configuration. SW4 is an option for a selectable A/B boot feature(you need to remove R43 before populating). 
+SOIC or DIP8 package SPI EEPROM is available for DSP's self-boot configuration. SW4 is an option for a selectable A/B boot feature(you need to remove R43 before populating SW4). 
 During you connect the USBi, Raspberry-Pi's I2C bus will be disconnected automatically.
 
 ### S/PDIF Input
@@ -69,7 +69,7 @@ Each Input Bi-phase-mark signal is XOR processed, so you can not use them simult
 An AUX5-ADC was used for this purpose. 
 ![Source Select](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/SourceSelectswitch.png?raw=true)
 
-Tapped Voltage divider and the rotary switch will make a digital look and feel, but the actual source selection should have been done with ADC value stabilization and applied the "look-up-table" processing for driving the MUX prepared for the Audio source selection. There are four levels of this control voltage plus you can tie it down to GND when the USB_MUTE == ON. The source Indicator LEDs header J13 is provided.
+Tapped Voltage divider and the rotary switch will make a digital look and feel, but the actual source selection should have been done with ADC value stabilization and applied the "look-up-table" processing for driving the MUX prepared for the Audio source selection. There are four levels of this control voltage plus you can tie it down to GND when the USB_MUTE == ON(High). The source Indicator LEDs header J13 is provided.
 
 ### Master Clock Generator and Driver
 A 512fs TCXO for 48kHz is provided. This enables to design capability of the External 96kHz Sampling ADC board.
@@ -84,7 +84,7 @@ The fan-out capability of DSP is limited. So the U15 drives the onboard ADC/DACs
 
 AUX0 through AUX4 will be useful for Analog-like control such as follows...
 * AUX0 for Master-Volume
-* AUX1-AUX4 for Gain-Trim or Change of parameter Control.
+* AUX1-AUX4 for Gain-Trim or Change of Parameter Control.
 
 Header J1 is provided. If you want to use external Pots, remove the onboard pots and connect them to the external pots.
 
@@ -108,11 +108,27 @@ Header J3 is provided for the connection of the High-Quality extra ADC board. Th
 A PCM1808 ADC is provided for the FM-Tuner or Tape-Deck such as legacy input sources.
 ![24bit ADC](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/24bitADC.png?raw=true)
 
-This chip can run better SNR performance in 48kHz sampling frequency.
+This chip can run better SNR performance in 48kHz sampling frequency than 96kHz.
 
 # Output Section
+TI's PCM5102A/PCM5101A/PCM5100A are available for the D/A conversion of Output Audio Sounds. You can select various output circuit configurations.
 
 ## Defalut Configuration
 ![DAC and Output](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DAC_Output.png?raw=true)
+
+High-quality full-balance line driver OPA1632R is used for the Differential RCA output or Balanced header output. Of course, you can bypass OPA1632R chip for the simple unbalanced output configuration. Each output has a power-on and Power-off muting circuit to eliminate pops during the main power transition.
+
+The Following diagrams are examples of each configuration. 
+
+### RCA Differential Output Configuration
+
+
+### Balanced Header Output Configuration for XLR  Connector
+
+
+### Simple Unbalanced RCA-pin output configuration
+
+## USB DAC Configuration
+A quad DAC Stereo output configuration is available. Two DAC's pair putout signals are substituted by OPA1632R's Differential Input Stage. As a result of this connection, the Non-linearity of DAC will be compensated and the signal-to-noise ratio will be increased by 6dB! theologically.
 
 

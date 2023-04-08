@@ -126,9 +126,10 @@ The Following diagrams are examples of each configuration.
 ### Balanced Header Output Configuration for XLR  Connector
 
 
+
 ### Simple Unbalanced RCA-pin output configuration
 
 ## USB DAC Configuration
-A quad DAC Stereo output configuration is available. Two DAC's pair putout signals are substituted by OPA1632R's Differential Input Stage. As a result of this connection, the Non-linearity of DAC will be compensated and the signal-to-noise ratio will be increased by 6dB! theologically.
+A quad DAC Stereo output configuration is available. Two DAC's pair output signals are substituted by OPA1632R's Differential Input Stage. As a result of this connection, the Non-linearity of DAC will be compensated and the signal-to-noise ratio will be increased by 6dB! theologically.
 
 

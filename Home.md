@@ -45,4 +45,5 @@ Raspberry-pi Related Features
 * On-board power supply for Raspberry-Pi with shutdown control
 
 
--> [Continue to Schematic Design Page](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Shchematic-Circuit-Diagram)
+-> [Continue to Schematic Design Page](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Shchematic-Circuit-Diagram)  
+-> [Board Workarounds](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Errata-and-Workarounds)

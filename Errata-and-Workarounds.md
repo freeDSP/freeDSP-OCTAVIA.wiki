@@ -10,3 +10,7 @@
 * **C13 keep away from U3**  
  To prevent the U3's heat ephemeral.  
 ![Offset Mounted C13](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/9d792c8e79713e4cc1553891a0463bd549f55f18/SOURCES/Documents/Figures/Offset_C13.jpg)
+
+* **R76 Change the value to 330R**  
+To reduce the gain of the coaxial S/PDIF receiver amplifier.
+[Change R76 to 330R](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/ChangeR76.jpg?raw=true)

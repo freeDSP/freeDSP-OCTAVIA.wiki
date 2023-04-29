@@ -14,6 +14,22 @@ This project divides stereo input sources into LF, MF, and HF output. Additional
 * LED(Red) -0.45dB FS
 * LED(Green) -26dB FS
 
+## Input Sources
+* Raspberry-pi
+* Amanero Combo384 or Compatibles
+* S/PDIF Coax
+* S/PDIF Optical
+* RCA Analog
+
+## Output
+1. Tweeter
+1. MidRange
+1. Wooffer
+1. Full Range Analog
+* S/PDIF Optical
+
+
+
 ## Schematic Diagram
 ![3way Crossover SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-Schematic_3wayCD_GainTrim.gif?raw=true)
 

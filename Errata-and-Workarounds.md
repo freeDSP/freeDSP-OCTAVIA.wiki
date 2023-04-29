@@ -8,7 +8,7 @@
 ![Removed D13](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/9d792c8e79713e4cc1553891a0463bd549f55f18/SOURCES/Documents/Figures/Removed_D13.jpg)
 
 * **C13 keep away from U3**  
- To prevent the U3's heat ephemeral.  
+ To prevent the U3's heat ephemeral.  Nice to add a heatsink on U3.
 ![Offset Mounted C13](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/9d792c8e79713e4cc1553891a0463bd549f55f18/SOURCES/Documents/Figures/Offset_C13.jpg)
 
 * **R76 Change the value to 330R**  

@@ -30,7 +30,7 @@ Indicates the power status of Raspberry-Pi and the Audio Muting functions.
 A debug header J4 for the serial console is provided. Use the TTL-232R-3V3 an FTDI USB-UART Cable for this purpose. GPIO17 or GPIO26 can detect the power switch SW3 and shutdown/restart button SW1 status. You need to implement a shutdown sequence when the ideal port is tied down to low. 
 
 ### Raspberry-pi Power Contol Curicit
-A delay shutdown feature is provided. If you install a demon process of watching GPIO17 (or GPIO26) automatic shutdown feature will be available.
+A delay shutdown feature is provided. If you install a demon process of watching GPIO17 (or GPIO26) automatic shutdown feature will be available. After you shutdown the Raspberry-pi, you can restart it by pushing the SW1 pushbutton.
 
 
 ## Amanero Combo384 USB-I2S Interface Slot

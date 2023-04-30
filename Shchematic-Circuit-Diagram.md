@@ -1,6 +1,9 @@
 **[FreeDSP OCTAVIA version 0.1 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/raw/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_0v1_Schematic.pdf)**
 
-# Circuit Design
+# Circuit Design  
+## System Block Diagram  
+![FreeDSP OCTAVIA Block Diagram](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Main%20Block%20Diagram.gif?raw=true)
+
 ## Power Supply Section
 ![Powser Supply Block](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PSU.png?raw=true)
 
@@ -111,7 +114,13 @@ A PCM1808 ADC is provided for the FM-Tuner or Tape-Deck such as legacy input sou
 This chip can run better SNR performance in 48kHz sampling frequency than 96kHz.
 
 # Output Section
+## DA Converter
 TI's PCM5102A/PCM5101A/PCM5100A are available for the D/A conversion of Output Audio Sounds. You can select various output circuit configurations.
+
+## Output Line Driver  
+![Line Driver](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Line%20Driver%20Block%20Diagram.gif?raw=true)  
+This Line driver circuit can be configured as RCA-pin differential output, XLR-Balanced output.
+Channel 3 and 7 also can be configured to differential (x4 DACs) mode
 
 ## Defalut Configuration
 ![DAC and Output](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DAC_Output.png?raw=true)

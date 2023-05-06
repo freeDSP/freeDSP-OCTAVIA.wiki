@@ -1,0 +1,34 @@
+# Build Custom Enclosure
+
+The physical profile of this board is too wide to find the off-the-shelf enclosure. So I design the original chassis for this board. 
+
+## Material and Tools
+Raspberry-pi uses Wi-Fi radio feature, so I decided to use wooden side panels for this chassis. All the materials are ready to buy at Home-Center DIY Corner.
+
+* Bronzed Aluminum Bar thickness of 3.0mm (W=40mm, L=300mm, 2pcs)
+* Aluminum Panel size of thickness of 2.0mm (100mm x 300mm)
+* Aluminum Panel size of thickness of 1.0mm (100mm x 300mm)
+* Wooden Panel (Acacia Wood, Rose Wood, Walnut, etc...)
+* Chip Spray Paint (Chassis Black for the Top Panel)
+
+## Schematic Drawing
+### Concept Design
+Initially, the design was optimized for just-fit size.  
+![Conceopt Design of Enclosure Chassis](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/SideWoodCaseConcept.jpg?raw=true)  
+
+
+### Actual CNC Design
+Rethinking the combination of other equipment, I changed it to fit the width of another chassis. Nearest sized chassis was 300mm wide. So I changed the design as follows...  
+
+![Panel Design for CNC Milling](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Chassis/OCTAVIA_CNC-Panel_Design.gif?raw=true)  
+
+## Milling the Face Panels
+I used tow types of milling-tools
+* End-Mill 3.18mm
+* V-Shape Mill  
+
+
+![Milled Panles](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/MilledPanels.JPG?raw=true)
+
+
+

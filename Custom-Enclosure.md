@@ -27,8 +27,9 @@ Rethinking the combination of other equipment, I changed it to fit the width of 
 
 ## Milling the Face Panels
 I used tow types of milling-tools
-* End-Mill 3.18mm
-* V-Shape Mill  
+
+* V-Shape Mill  (for Lettering)
+* End-Mill 3.18mm (for Drilling holes)
 
 
 ![Milled Panles](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/MilledPanels.JPG?raw=true)

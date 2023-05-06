@@ -47,4 +47,5 @@ Raspberry-pi Related Features
 
 -> [Continue to Schematic Design Page](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Shchematic-Circuit-Diagram)  
 -> [Board Workarounds](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Errata-and-Workarounds)  
+-> [Custom Enclosure Building](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Custom-Enclosure)
 -> [Example Projects](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Example-Applications)

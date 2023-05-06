@@ -33,5 +33,5 @@ I used tow types of milling-tools
 
 ![Milled Panles](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/MilledPanels.JPG?raw=true)
 
-
+It takes one hour for the front and takes more than 5 hours for the rear. The bottom chassis is not needed to use the fixing post.
 

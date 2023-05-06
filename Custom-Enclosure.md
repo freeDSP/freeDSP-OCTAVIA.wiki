@@ -10,6 +10,9 @@ Raspberry-pi uses Wi-Fi radio feature, so I decided to use wooden side panels fo
 * Aluminum Panel size of thickness of 1.0mm (100mm x 300mm)
 * Wooden Panel (Acacia Wood, Rose Wood, Walnut, etc...)
 * Chip Spray Paint (Chassis Black for the Top Panel)
+* Insert Nuts (M4, M3)
+* Hexagon Screw (M4)
+* Screws and Washers (M4, M3)
 
 ## Schematic Drawing
 ### Concept Design

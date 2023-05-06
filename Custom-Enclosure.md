@@ -41,7 +41,8 @@ I used two types of milling-tools
 My CNC3018 pro MAX takes one hour for the front and takes more than 5 hours for the rear. The bottom chassis is not necessary to use the PCB fixing post.
 
 ## Filling Rasin into the LED Indicator Hole
-Embedded SMD LED indicator lights will be guided inside the dip of the UV-Rasin.
+Embedded SMD LED indicator lights will be guided through from the inside to the face panel. 
 ![Flat Surface LED Inidicator](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FillingResinIntoLED-Hall.JPG?raw=true)  
-（This photo is the flip side of the Front Panel. You can see the mistaken version ;-)  
+（This photo is the flip side of the Front Panel. You can see the mistaken version ;-) 
+Filling and making a dip of the UV-Rasin. 
 You'd better use the syringe to fill the UV-Rasin.

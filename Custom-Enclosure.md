@@ -9,7 +9,7 @@ Raspberry-pi uses Wi-Fi radio feature, so I decided to use wooden side panels fo
 * Aluminum Panel size of thickness of 2.0mm (100mm x 300mm)
 * Aluminum Panel size of thickness of 1.0mm (100mm x 300mm)
 * Wooden Panel (Acacia Wood, Rose Wood, Walnut, etc...)
-* Chiping Spray Paint ("Chassis Black" for the Top Panel)
+* Chipping Spray Paint ("Chassis Black" for the Top Panel)
 * Insert Nuts (M4, M3)
 * Hexagon Screw (M4)
 * Screws and Washers (M4, M3)
@@ -21,12 +21,16 @@ Initially, the design was optimized for just-fit size.
 
 
 ### Actual CNC Design
-Rethinking the combination of other equipment, I changed it to fit the width of another chassis. Nearest sized chassis was 300mm wide. So I changed the design as follows...  
+Rethinking the combination of other equipment, I changed it to fit the width of another chassis. Nearest sized chassis was 300mm wide. 
+
+![Muched Width Equipment](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Enclosure%20Coner%20Photo.JPG?raw=true)  
+
+So I changed the design as follows...  
 
 ![Panel Design for CNC Milling](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Chassis/OCTAVIA_CNC-Panel_Design.gif?raw=true)  
 
 ## Milling the Face Panels
-I used tow types of milling-tools
+I used two types of milling-tools
 
 * V-Shape Mill  (for Lettering)
 * End-Mill 3.18mm (for Drilling holes)
@@ -34,5 +38,9 @@ I used tow types of milling-tools
 
 ![Milled Panles](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/MilledPanels.JPG?raw=true)
 
-My CNC3018 pro MAX takes one hour for the front and takes more than 5 hours for the rear. The bottom chassis is not necessery to use the PCB fixing post.
+My CNC3018 pro MAX takes one hour for the front and takes more than 5 hours for the rear. The bottom chassis is not necessary to use the PCB fixing post.
 
+## Filling Rasin into the LED Indicator Hole
+Embedded SMD LED indicator lights will be guided inside the dip of the UV-Rasin.
+![Flat Surface LED Inidicator](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FillingResinIntoLED-Hall.JPG?raw=true)  
+You'd better use the syringe to fill the UV-Rasin.

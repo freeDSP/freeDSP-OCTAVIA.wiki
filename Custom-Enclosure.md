@@ -46,4 +46,4 @@ Embedded SMD LED indicator lights will be guided through from the inside to the 
 （This photo is the flip side of the Front Panel. You can see the mistaken version ;-)  
 
  
-Filling and making a dip of the UV-Rasin. You'd better use the syringe for filling.
+Filling and making a dip of the UV-Rasin. Another side is masking sealed by tape.  You'd better use the syringe for filling.

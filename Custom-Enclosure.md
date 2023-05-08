@@ -47,3 +47,11 @@ Embedded SMD LED indicator lights will be guided through from the inside to the 
 
  
 Filling and making a dip of the UV-Rasin. Another side is masking sealed by tape.  You'd better use the syringe for filling.
+
+# Building Enclosure
+Sidewoods are mounted on the 2.0mm AL Base plate. PCB is hanging between front and rear face panels.  
+![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Chassis/PaseInsideViewPhoto.JPG?raw=true)
+
+Raspberry-pi Shutdown/Reboot button and DSP Reset button was reverse mounted for debugging only use.   
+![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/IMG_6224.jpg?raw=true)
+

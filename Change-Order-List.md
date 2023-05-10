@@ -1,0 +1,22 @@
+# PCB design from ver0.1 to 0.2
+
+### Parts Vale Changed
+* R100, R101, R102, R103 (330R -> 1k) _To dim the LED brightness_
+* R7, R33 (1k -> 3.3k) _To expand the range of working power supply voltage
+* R76 (4.7k -> 330R) _To decrease the gain_
+* SW1, SW7 (PTS645V) _Changed to have a fixing tabs_
+
+### Circuit Changed
+* J13 pin1 net ("+5V" -> "+3.3V") _Always on and decreases the position LED brightness_
+* PCM5012A XSMT control circuit design had changed
+ 
+### Add Parts
+* J7 (4pin 2.54mm Header) _Extention header for Power indicator LED_
+* D22, D23 (1N4148W) _used for XSMT control_
+* Q32 (AO3401A) _used for XSMT control_
+* R50 (10k) _used for XSMT control_
+
+### Design Changed
+* U3, U7 (Thermal Relief Added)
+* D3 (Moved between SW2 and SW3)
+

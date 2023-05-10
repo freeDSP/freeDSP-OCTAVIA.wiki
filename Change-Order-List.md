@@ -12,6 +12,7 @@
  
 ### Add Parts
 * J7 (4pin 2.54mm Header) _Extention header for Power indicator LED_
+* J9 (3pin 2.54mm Header) _Extention header for MP6/MP7 indicator LED_
 * D22, D23 (1N4148W) _used for XSMT control_
 * Q32 (AO3401A) _used for XSMT control_
 * R50 (10k) _used for XSMT control_

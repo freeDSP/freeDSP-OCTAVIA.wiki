@@ -9,6 +9,7 @@
 ### Circuit Changed
 * J13 pin1 net ("+5V" -> "+3.3V") _Always on and decreases the position LED brightness_
 * PCM5012A XSMT control circuit design had changed
+* Pinout of J8 changed (0V,VCC,SDA,SCL) _To fit the small OLED Display_
  
 ### Add Parts
 * J7 (4pin 2.54mm Header) _Extention header for Power indicator LED_

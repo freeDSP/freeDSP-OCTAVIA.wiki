@@ -6,20 +6,18 @@
 * R7, R33 (1k -> 3.3k) _To expand the range of working power supply voltage
 * R76 (4.7k -> 330R) _To decrease the gain_
 * SW1, SW7 (PTS645V) _Changed to have a fixing tabs_  
-Such as OLED modules...  
-≈
-
+## ### ## 
 ### Circuit Changed
-SW1, SW7 (PTS645V) Changed to have fixing tabs
+SW1, SW7 (PTS645V) PCM5012A XSMT control circuit design had changed
+* Pinout of J8 changed (0V,VCC,SDA,SCL) _To fit the small OLED Display_
+Intend to use the following kinds of devices.
+ Changed to have fixing tabs
 Such as OLED modules...  
-![a](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/OLED_0inchi95.jpg?raw=true# )
+
+![a](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/OLED_0inchi95.jpg?raw=true#)
 ![aa](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/OLED_0inch91.jpg?raw=true)
 
 1 22* J13 pin1 net ("+5V" -> "+3.3V") _Always on and decreases the position LED brightness_
-* PCM5012A XSMT control circuit design had changed
-* Pinout of J8 changed (0V,VCC,SDA,SCL) _To fit the small OLED Display_
-Intend to use the following kinds of devices.
- 
 ### Add Parts
 * J7 (4pin 2.54mm Header) _Extention header for Power indicator LED_
 * J9 (3pin 2.54mm Header) _Extention header for MP6/MP7 indicator LED_

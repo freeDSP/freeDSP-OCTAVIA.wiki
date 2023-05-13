@@ -12,7 +12,7 @@ Such as OLED modules...
 ### Circuit Changed
 SW1, SW7 (PTS645V) Changed to have fixing tabs
 Such as OLED modules...  
-![a](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/OLED_0inchi95.jpg?raw=true)
+![a](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/OLED_0inchi95.jpg?raw=true# )
 ![aa](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/OLED_0inch91.jpg?raw=true)
 
 1 22* J13 pin1 net ("+5V" -> "+3.3V") _Always on and decreases the position LED brightness_

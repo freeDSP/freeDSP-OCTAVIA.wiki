@@ -1,15 +1,22 @@
 # PCB design from ver0.1 to 0.2
+![Version 0.2 Board TOp View](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v2_PCB-TOPVIEW.jpg?raw=true)
 
 ### Parts Vale Changed
 * R100, R101, R102, R103 (330R -> 1k) _To dim the LED brightness_
 * R7, R33 (1k -> 3.3k) _To expand the range of working power supply voltage
 * R76 (4.7k -> 330R) _To decrease the gain_
-* SW1, SW7 (PTS645V) _Changed to have a fixing tabs_
+* SW1, SW7 (PTS645V) _Changed to have a fixing tabs_  
+Such as OLED modules...  
+≈
 
 ### Circuit Changed
-* J13 pin1 net ("+5V" -> "+3.3V") _Always on and decreases the position LED brightness_
+SW1, SW7 (PTS645V) Changed to have a fixing tabs
+Such as OLED modules...
+
+1 22* J13 pin1 net ("+5V" -> "+3.3V") _Always on and decreases the position LED brightness_
 * PCM5012A XSMT control circuit design had changed
 * Pinout of J8 changed (0V,VCC,SDA,SCL) _To fit the small OLED Display_
+Intend to use as the following kinds of devices.
  
 ### Add Parts
 * J7 (4pin 2.54mm Header) _Extention header for Power indicator LED_

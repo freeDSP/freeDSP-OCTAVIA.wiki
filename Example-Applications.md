@@ -1,31 +1,72 @@
-# 3way Crossover Channel Divider
-## Overview 
+# Simple Through Master Volume Control
+## Overview  
+This is just a sample project where you can start your design implementation.  
 
-This project divides stereo input sources into LF, MF, and HF output. Additional FIll-Range output is provided. 
+### Sampling Rate
+96kHz
 
-## Controls
-* Master Volume 
-* Gain Trim (Full Range Output)  
-* Gain Trim (Woofer Output, 48dB/oct, Linkwitz-Riley)  
-* Gain Trim (Mid Range Output, 48dB/oct, Linkwitz-Riley)  
-* Gain Trim (Tweeter Output, 48dB/oct, Linkwitz-Riley)  
+### Controls
+* Master Volume (AUX0)
+* Trim1 (AUX1)  
+* Trim2 (AUX2)  
+* Trim3 (AUX3)  
+* Trim4 (AUX4) 
 
-## Indicators
-* LED(Red) -0.45dB FS
-* LED(Green) -26dB FS
-
-## Input Sources
+### Input Sources
 * Raspberry-pi
 * Amanero Combo384 or Compatibles
 * S/PDIF Coax
 * S/PDIF Optical
 * RCA Analog
 
-## Output
-1. Tweeter
-1. MidRange
-1. Wooffer
-1. Full Range Analog
+### Output
+* 0/1
+* 16/17
+* 32/33
+* 40/41
+* S/PDIF Optical
+
+
+## Schematic Diagram
+![Default SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-OCTAVIA_Thru-Trim.gif?raw=true)
+
+### SigmaStudio Project File
+[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_Thru-Trim.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_Thru-Trim.dspproj)
+
+
+***
+# 3way Crossover Channel Divider with Individual Gain Control
+## Overview 
+
+This project divides stereo input sources into LF, MF, and HF output. Additional FIll-Range output is provided. 
+Each band output has its gain trimming controls.
+
+### Sampling Rate
+96kHz  
+
+### Controls
+* Master Volume  (AUX0)
+* Gain Trim AUX1 (Full Range Output) 
+* Gain Trim AUX2 (Woofer Output, 48dB/oct, Linkwitz-Riley)  
+* Gain Trim AUX3 (Mid Range Output, 48dB/oct, Linkwitz-Riley)  
+* Gain Trim AUX4 (Tweeter Output, 48dB/oct, Linkwitz-Riley)  
+
+### Indicators
+* LED(Red) -0.45dB FS
+* LED(Green) -26dB FS
+
+### Input Sources
+* Raspberry-pi
+* Amanero Combo384 or Compatibles
+* S/PDIF Coax
+* S/PDIF Optical
+* RCA Analog
+
+### Output
+* Tweeter (0/1)
+* MidRange (16/17)
+* Woofer (32/33)
+* Full Range Analog (40/41)
 * S/PDIF Optical
 
 
@@ -33,5 +74,50 @@ This project divides stereo input sources into LF, MF, and HF output. Additional
 ## Schematic Diagram
 ![3way Crossover SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-Schematic_3wayCD_GainTrim.gif?raw=true)
 
-## SigmaStudio Project File
+### SigmaStudio Project File
 [https://github.com/freeDSP/freeDSP-OCTAVIA/raw/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_3wayCrossover.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/raw/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_3wayCrossover.dspproj)
+
+
+
+***
+# 3way Crossover Channel Divider with Delay Control
+## Overview 
+
+This project divides stereo input sources into LF, MF, and HF output. Additional FIll-Range output is provided. 
+Woofer's gain and delay time are fixed. Midrange and Tweeter have their gain and delay time control.
+
+### Sampling Rate
+96kHz  
+
+### Controls
+* Master Volume (AUX0)
+* Midrange Delay Time Trim (AUX1)  
+* Midrange Gain Trim (AUX2)  
+* Tweeter Delay Time Trim (AUX3)  
+* Tweeter Gain Trim (AUX4)  
+
+### Indicators
+* LED(Red) -0.45dB FS
+* LED(Green) -26dB FS
+
+### Input Sources
+* Raspberry-pi
+* Amanero Combo384 or Compatibles
+* S/PDIF Coax
+* S/PDIF Optical
+* RCA Analog
+
+### Output
+* 40/41 Tweeter (HPF, 48dB/oct, Linkwitz-Riley)
+* 32/33 MidRange (BPF, 48dB/oct, Linkwitz-Riley)
+* 16/17 Wooffer (LPF, 48dB/oct, Linkwitz-Riley)
+* 0/1 Full Range Analog
+* S/PDIF Optical (Full Range)
+
+
+
+## Schematic Diagram
+![3way Crossover SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/3way-CD_Delay_Gain_Trim.gif?raw=true)
+
+### SigmaStudio Project File
+[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj)

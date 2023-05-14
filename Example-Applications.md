@@ -7,12 +7,12 @@ This is just a sample project where you can start your design implementation.
 
 ### Controls
 * Master Volume (AUX0)
-* Trim1 (AUX1)  
-* Trim2 (AUX2)  
-* Trim3 (AUX3)  
-* Trim4 (AUX4) 
+* Gain Trim1 (AUX1)  
+* Gain Trim2 (AUX2)  
+* Gain Trim3 (AUX3)  
+* Gain Trim4 (AUX4) 
 
-### Input Sources
+### Input Sources (Most Left to CW)
 * Raspberry-pi
 * Amanero Combo384 or Compatibles
 * S/PDIF Coax

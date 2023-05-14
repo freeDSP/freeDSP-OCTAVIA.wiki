@@ -1,4 +1,5 @@
 # PCB design from ver0.1 to 0.2
+Version 0.2 Board Image  
 ![Version 0.2 Board TOp View](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v2_PCB-TOPVIEW.jpg?raw=true)
 
 ### Parts Vale Changed

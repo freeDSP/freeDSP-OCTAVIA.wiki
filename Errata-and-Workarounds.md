@@ -23,7 +23,7 @@ To reduce the gain of the coaxial S/PDIF receiver amplifier.
 
 * **Source Selector Position Indicator LED**
 The Anode side net was raspberry-pi's power rail +5V, So the LED does not turn on during the Raspberry-pi is not active. If the LED is turned on, It's too bright to see from the front. The workaround is attached picture (Use the ADC header's +3.3V instead of current design)  
-![Using 3.3V rail instead of +5V](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-OCTAVIA_Thru-Trim.gif?raw=true)
+![Using 3.3V rail instead of +5V](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Source-Position-Indicator-L.jpg?raw=true)
 
 
 * **Programming Parameter change for 256kbit M95256 EEPROM**  

@@ -1,4 +1,4 @@
-# PCB design from ver0.1 to 0.2
+# PCB design Change from ver0.1 to 0.2
 Version 0.2 Board Image  
 ![Version 0.2 Board TOp View](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v2_PCB-TOPVIEW.jpg?raw=true)
 
@@ -14,21 +14,25 @@ Version 0.2 Board Image
 * SW1, SW7 (PTS645V) PCM5012A XSMT control circuit design had changed
 * J13 pin1 net ("+5V" -> "+3.3V") _Always on and decreases the position LED brightness_
 * Pinout of J8 changed (0V,VCC,SDA,SCL) _To fit the small OLED Display_
-Intend to use the following kinds of devices.
- 
-Such as OLED modules...  
+> Intend to use the following kinds of devices.
+>  
+> Such as OLED modules...  
 
 ![a](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/OLED_0inchi95.jpg?raw=true#)
 ![aa](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/OLED_0inch91.jpg?raw=true)
 
 ### Add Parts
-* J7 (4pin 2.54mm Header) _Extention header for Power indicator LED_
+* J7 (4pin 2.54mm Header) _Extention header for Power indicator RAGB LED_  
+> Anode Common RGB LED will fit for external Power status indicator.  
+> ![RGB LED](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/AnodeCommonRGB-LED.png?raw=true)  
+> Pin order is RED - Anode - GREEN - BLUE (Bottom to up) 
+
 * J9 (3pin 2.54mm Header) _Extention header for MP6/MP7 indicator LED_
-* D22, D23 (1N4148W) _used for XSMT control_
-* Q32 (AO3401A) _used for XSMT control_
-* R50 (10k) _used for XSMT control_
+* D22, D23 (1N4148W) _used for XSMT control citcuit_
+* Q32 (AO3401A) _used for XSMT control citcuit_
+* R50 (10k) _used for XSMT control citcuit_
 
 ### Design Changed
 * U3, U7 (Thermal Relief Added)
 * D3 (Moved between SW2 and SW3)
-
+* C13 moved away from the heat source

@@ -47,7 +47,7 @@ Raspberry-pi Related Features
 Continue to ...  
 -> [Schematic Design Page](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Shchematic-Circuit-Diagram)  
 -> [Custom Enclosure Building](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Custom-Enclosure)  
--> [Example Projects](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Example-Applications)  
+-> [Example SigmaStudio Projects](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Example-Applications)  
 -> [Configuring the DSP and EEPROM](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Configureing-the-DSP-and-EEPROM)  
 -> [Board Workarounds](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Errata-and-Workarounds)  
 -> [Change Order List](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Change-Order-List)

@@ -21,6 +21,11 @@
 To reduce the gain of the coaxial S/PDIF receiver amplifier.  
 ![Change R76 to 330R](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/ChangeR76.jpg?raw=true)
 
+* **Source Selector Position Indicator LED**
+The Anode side net was raspberry-pi's power rail +5V, So the LED does not turn on during the Raspberry-pi is not active. If the LED is turned on, It's too bright to see from the front. The workaround is attached picture (Use the ADC header's +3.3V instead of current design)  
+![Using 3.3V rail instead of +5V](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-OCTAVIA_Thru-Trim.gif?raw=true)
+
+
 * **Programming Parameter change for 256kbit M95256 EEPROM**  
 The code-page size is different from the 25LC1024. So you need to change the "Memory Size" 262144, "Page Size" to 64, and the "N of Address Bytes" equals 2.  
 ![Change R76 to 330R](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Using_M95256_EEPROM.png?raw=true)

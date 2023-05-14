@@ -5,7 +5,7 @@ There are two ways to download the firmware to the SigmaDSP. One is using USBi C
 
 
 ***
-# 1. Using USBi
+# Method-1: Using USBi
 This is a standard way to configure the DSP and write the SPI-EEPROM. The necessary equipment is as follows...
 * [SIgmaStudio](https://www.analog.com/en/design-center/evaluation-hardware-and-software/software/ss_sigst_02.html) installed Windows running PC (64bit version)
 * USBi or [Conpatible Device](https://github.com/freeDSP/freeUSBi)(i.e. Free-USBi)
@@ -44,7 +44,7 @@ This is a standard way to configure the DSP and write the SPI-EEPROM. The necess
 
  
 ***
-# Using SigmaStudio over TCP with the Raspberry Pi  
+# Method-2: Using SigmaStudio over TCP with the Raspberry Pi  
 [This software](https://github.com/blus-audio/sigmadsp) is written by [elagil](https://www.diyaudio.com/community/members/elagil.273003/). The software package is a Python application, which can control FreeDSP OCTAVIA over the network.  
 * The backend service is the core application, which connects to the DSP via SPI or I2C,
 * Exposes a TCP interface towards SigmaStudio (on the default port 8087)

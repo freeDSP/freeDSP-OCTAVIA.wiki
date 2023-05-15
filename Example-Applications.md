@@ -91,9 +91,9 @@ Woofer's gain and delay time are fixed. Midrange and Tweeter have their gain and
 
 ### Controls
 * Master Volume (AUX0)
-* Midrange Delay Time Trim (AUX1)  
+* Midrange Delay Time Trim (AUX1) _max 32 samples_ 
 * Midrange Gain Trim (AUX2)  
-* Tweeter Delay Time Trim (AUX3)  
+* Tweeter Delay Time Trim (AUX3)  _max 32 samples_  
 * Tweeter Gain Trim (AUX4)  
 
 ### Indicators

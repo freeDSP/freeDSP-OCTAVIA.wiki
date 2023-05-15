@@ -114,7 +114,8 @@ Woofer's gain and delay time are fixed. Midrange and Tweeter have their gain and
 * 0/1 Full Range Analog
 * S/PDIF Optical (Full Range)
 
-
+### Features
+* Low-end compensation type Parametric EQ (for Linkwitz EQ)
 
 ## Schematic Diagram
 ![3way Crossover SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/3way-CD_Delay_Gain_Trim.gif?raw=true)

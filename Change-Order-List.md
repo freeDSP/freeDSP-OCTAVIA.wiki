@@ -32,7 +32,7 @@ Version 0.2 Board Image
 * Q32 (AO3401A) _used for XSMT control citcuit_
 * R50 (10k) _used for XSMT control citcuit_
 
-### Design Changed
+### Board Design Changed
 * U3, U7 (Thermal Relief Added)
 * D3 (Moved between SW2 and SW3)
 * C13 moved away from the heat source

@@ -13,7 +13,7 @@ Version 0.2 Board Image
 * PCM5012A XSMT control circuit design had changed
 * SW1, SW7 (PTS645V) for PCM5012A XSMT control circuit design had changed
 * J13 pin1 net ("+5V" -> "+3.3V") _Always on and decreases the position LED brightness_
-* Pinout of J8 changed (0V,VCC,SDA,SCL) _To fit the small OLED Display_
+* Pinout of J8 changed (0V,VCC,SCL,SDA) _To fit the small OLED Display_
 > Intend to use the following kinds of devices.
 >  
 > Such as OLED modules...  

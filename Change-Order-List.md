@@ -23,9 +23,9 @@ Version 0.2 Board Image
 
 ### Add Parts
 * J7 (4pin 2.54mm Header) _Extention header for Power indicator RAGB LED_  
-> Anode Common RGB LED will fit for external Power status indicator.  
-> ![RGB LED](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/AnodeCommonRGB-LED.png?raw=true)  
-> Pin order is RED - Anode - GREEN - BLUE (Bottom to up) 
+ Anode Common RGB LED will fit for external Power status indicator.  
+ ![RGB LED](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/AnodeCommonRGB-LED.png?raw=true)  
+ Pin order is RED - Anode - GREEN - BLUE (Bottom to up) 
 
 * J9 (3pin 2.54mm Header) _Extention header for MP6/MP7 indicator LED_
 * D22, D23 (1N4148W) _used for XSMT control citcuit_

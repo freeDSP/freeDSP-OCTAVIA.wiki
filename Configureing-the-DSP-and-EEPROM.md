@@ -8,7 +8,13 @@ There are two ways to download the firmware to the SigmaDSP. One is using USBi C
 # Method-1: Using USBi
 This is a standard way to configure the DSP and write the SPI-EEPROM. The necessary equipment is as follows...
 * [SIgmaStudio](https://www.analog.com/en/design-center/evaluation-hardware-and-software/software/ss_sigst_02.html) installed Windows running PC (64bit version)
-* USBi or [Conpatible Device](https://github.com/freeDSP/freeUSBi)(i.e. Free-USBi)
+* USBi or [Conpatible Device](https://github.com/freeDSP/freeUSBi)(i.e. Free-USBi)  
+ if you have trouble on installing the FreeUSBi driver, please try the 3E Audio version as follows link ...  
+ 3e-Audio version FreeUSBi Manual & Driver  
+ [http://www.3e-audio.com/wp-content/uploads/2018/12/FreeUSBi-Driver-Install-Guide_Rev1.1.pdf](http://www.3e-audio.com/wp-content/uploads/2018/12/FreeUSBi-Driver-Install-Guide_Rev1.1.pdf)  (Driver Install Guide)  
+ [http://www.3e-audio.com/wp-content/uploads/2018/12/FreeUSBi-Driver.rar](http://www.3e-audio.com/wp-content/uploads/2018/12/FreeUSBi-Driver.rar) （FreeUSBi Driver for Win7/Win10)
+
+
 
 ## Programming Steps  
 ### Step-by-Step Instruction 

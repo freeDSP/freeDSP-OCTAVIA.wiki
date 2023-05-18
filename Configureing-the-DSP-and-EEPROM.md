@@ -27,8 +27,9 @@ This is a standard way to configure the DSP and write the SPI-EEPROM. The necess
  ![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Select_USBi_I2C.gif?raw=true)  
 5. Click the "Compile-Link-Download" button.  
 ![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/CompileLinkDownloadButton.gif?raw=true)  
-
-6. Connect the USBi or Compatible device to FreeDSP OCTAVIA's J12.
+You may see some kind of error "Not Connected". (This action is just only for switching the USBi from SPI to I2C mode before connecting the hardware.)
+ 
+6. Connect the USBi or Compatible device to FreeDSP OCTAVIA's J12. Then click the "Compile-Link-Download" button again.  
 7. Right Mouse button Click on the IC1 ADAU1452 balloon. Then select the "Self boot memory" > "Write Latest Compilation through DSP" pull-down menu.
 ![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/SelectingWriteMenu.gif?raw=true)  
 

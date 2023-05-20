@@ -27,10 +27,10 @@ This is a special implementation just for measuring performance.
 
 
 ## Schematic Diagram
-![Default SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-OCTAVIA_3wayCrossover_DelayTrim.gif?raw=true)
+![Default SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-OCTAVIA_JustThru.gif?raw=true)
 
 ### SigmaStudio Project File
-[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_JustThru.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj)
+[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_JustThru.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_JustThru.dspproj)
 
 
 ***
@@ -71,10 +71,10 @@ This is just a sample project where you can start your design implementation.
 
 
 ***
-# 2way Channel Divider with PEQ Individual Delay & Trim Control
+# 2way Channel Divider with Linkwitz PEQ Delay & Trim Control
 ## Overview 
 
-This project divides stereo input sources into Woofer and Tweeter output. Additional subwoofer and FIll-Range output is provided. 
+This project divides stereo input sources into Woofer and Tweeter output. Additional subwoofer and FIll-Range output are provided. 
 Each band output has its gain & delay trimming controls.
 
 ### Sampling Rate
@@ -109,7 +109,7 @@ Each band output has its gain & delay trimming controls.
 
 
 ## Schematic Diagram
-![3way Crossover SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-OCTAVIA_2wayCrossover_with_Sub_DelayTrim?raw=true)
+![3way Crossover SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-OCTAVIA_2wayCrossover_with_Sub_DelayTrim.gif?raw=true)
 
 ### SigmaStudio Project File
 [https://github.com/freeDSP/freeDSP-OCTAVIA/raw/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_2wayCrossover_with_Sub_DelayTrim.pproj](https://github.com/freeDSP/freeDSP-OCTAVIA/raw/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_2wayCrossover_with_Sub_DelayTrim.dspproj)
@@ -155,7 +155,7 @@ Woofer's gain and delay time are fixed. Midrange and Tweeter have their gain and
 * Low-end compensation type Parametric EQ (for Linkwitz EQ)
 
 ## Schematic Diagram
-![3way Crossover SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-OCTAVIA_3wayCrossover_DelayTrim?raw=true)
+![3way Crossover SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-OCTAVIA_3wayCrossover_DelayTrim.gif)
 
 ### SigmaStudio Project File
-[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DDSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj)
+[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DDSP-OCTAVIA_3wayCDSP-OCTAVIA_3wayCrossover_DelayTrim.gif](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj)

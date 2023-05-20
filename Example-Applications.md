@@ -8,7 +8,8 @@ This is a special implementation just for measuring performance.  No Volume cont
 96kHz
 
 ### Controls
-* none
+* Source Selection Only
+* Controls none
 
 ### Input Sources (Most Left to CW)
 * Raspberry-pi

@@ -15,14 +15,14 @@ The board will work. But you'd better check the power rail voltages first if you
  _(You'll see the red-LED turns, and it changes to blue few seconds later)_
 
 ### Step4  
- Measure the test-point #1 through #5 voltages with a Multimeter.
+ Measure the test-point #1 through #5 referenced to GND voltages with a Multimeter.
 
 ### Step5 (Raspberry-pi User Only)  
- Turon on the SW3  
+ Turn on the SW3. Power up the +5V for Raspberry-pi.    
  _(You will see the LED color change to Green)_
 
 ### Step6  (Raspberry-pi User Only)  
- Measure test-point #5 with a Multimeter.  
+ Measure test point #5 with a Multimeter.  
   _If your power supply capacity is not enough for driving Raspnerry-pi, Test-point #5 voltage will drop._ 
   _I recommend using the 3A or more capable power supply if you face this kind of trouble._
 

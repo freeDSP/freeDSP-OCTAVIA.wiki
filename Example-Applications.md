@@ -34,7 +34,7 @@ This is a special implementation just for measuring performance.
 
 
 ***
-# Simple Through Master Volume & Trim Control
+# Simple Through Master Volume & Gain Trim Control
 ## Overview  
 This is just a sample project where you can start your design implementation.  
 

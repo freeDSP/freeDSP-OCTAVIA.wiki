@@ -1,3 +1,35 @@
+# Simple Through for Measurement No Volume Control
+## Overview  
+This is a special implementation just for measuring performance.  
+
+### Sampling Rate
+96kHz
+
+### Controls
+* none
+
+### Input Sources (Most Left to CW)
+* Raspberry-pi
+* Amanero Combo384 or Compatibles
+* S/PDIF Coax or Optical
+* RCA Analog
+
+### Output
+* 0/1
+* 16/17
+* 32/33
+* 40/41
+* S/PDIF Optical  
+  (All out puts are the same L/R sources)
+
+
+
+## Schematic Diagram
+![Default SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-OCTAVIA_JustThru.gif?raw=true)
+
+### SigmaStudio Project File
+[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_JustThru.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_JustThru.dspproj)
+
 # Simple Through Master Volume Control
 ## Overview  
 This is just a sample project where you can start your design implementation.  

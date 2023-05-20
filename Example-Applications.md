@@ -1,8 +1,8 @@
 
 ***
-# Special Project for Measurement  
+# Special Passthrough Project for Audio Measurement  
 ## Overview  
-This is a special implementation just for measuring performance.  
+This is a special implementation just for measuring performance.  No Volume control is available.
 
 ### Sampling Rate
 96kHz

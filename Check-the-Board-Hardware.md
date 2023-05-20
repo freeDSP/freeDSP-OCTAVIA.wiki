@@ -22,7 +22,7 @@ The board will work. But you'd better check the power rail voltages first if you
  _(You will see the LED color change to Green)_
 
 ### Step6  (Raspberry-pi User Only)  
- Measure the test-point #5  
+ Measure test-point #5 with a Multimeter.  
   _If your power supply capacity is not enough for driving Raspnerry-pi, Test-point #5 voltage will drop._ 
   _I recommend using the 3A or more capable power supply if you face this kind of trouble._
 

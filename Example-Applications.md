@@ -34,9 +34,9 @@ This is a special implementation just for measuring performance.  No Volume cont
 
 
 ***
-# Simple Through Master Volume & Gain Trim Control
+# Desingn Template Project
 ## Overview  
-This is just a sample project where you can start your design implementation.  
+This is just a sample project where you can start your design implementation.   Master Volume and Gain-Trimer x4
 
 ### Sampling Rate
 96kHz

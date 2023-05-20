@@ -1,0 +1,29 @@
+After you complete the hand-mounted parts on your board, finally you'll connect the wall power adaptor plug to your board. 
+The board will work. But you'd better check the power rail voltages first if you need something to rework.
+
+# Supply Voltage Check Points  
+![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/PowerRailCheck.jpg?raw=true)  
+
+### Step1  
+ Turn off the SW2 and SW3. 
+
+### Step2  
+ Connect the wall DC-power adaptor to your board. 
+
+### Step3
+ Turn on the SW2  
+ _(You'll see the red-LED turns, and it changes to blue few seconds later)_
+
+### Step4  
+ Measure the test-point #1 through #5 voltages with a Multimeter.
+
+### Step5 (Raspberry-pi User Only)  
+ Turon on the SW3  
+ _(You will see the LED color change to Green)_
+
+### Step6  
+ Measure the test-point #5  
+  _If your power supply capacity is not enough for driving Raspnerry-pi, Test-point #5 voltage will drop._ 
+  _I recommend using the 3A or more capable power supply if you face this kind of trouble._
+
+

@@ -15,7 +15,8 @@ The board will work. But you'd better check the power rail voltages first if you
  _(You'll see the red-LED turns, and it changes to blue few seconds later)_
 
 ### Step4  
- Measure the test-point #1 through #5 referenced to GND voltages with a Multimeter.
+ Measure the test-point #1 through #5 referenced to GND voltages with a Multimeter.  
+ If the heat dispassion of U7 is insufficient, The Test Point #5 voltage will be runaway exceeds. (So I recommended using a lower voltage power supply)
 
 ### Step5 (Raspberry-pi User Only)  
  Turn on the SW3. Power up the +5V for Raspberry-pi.    

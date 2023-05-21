@@ -3,7 +3,7 @@ Version 0.2 Board Image
 ![Version 0.2 Board TOp View](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v2_PCB-TOPVIEW.jpg?raw=true)
 
 ### Recommended Wall Power Adaptor  
-* Supply Voltage DC12V -> DC9V 2A or More (_To reduce the heat dispassion_)
+* Supply Voltage DC12V -> DC9V 2A or More (_To reduce the heat radiation_)
 
 ### Parts Vale Changed
 * R100, R101, R102, R103 (330R -> 1k) _To dim the LED brightness_

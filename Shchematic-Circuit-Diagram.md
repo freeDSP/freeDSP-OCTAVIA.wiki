@@ -38,6 +38,9 @@ This slot is I<sup>2</sup>S Input provided for USB-Audio Source.
 
 ![Amanero Input CIrcuitt](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_AmaneroCombo384Slot.png?raw=true)
 
+If the Combo384 output MUTE during you select the USB, PCM5102A's XSMT (Soft Mute) will invoke. Also the protection for the DSD stream. This mute function also will be active during Power-On and Off.
+
+
 You will find various Amanero-compatible USB-Audio Interface boards at Ali-Express. Such as follows...
 
 | Board Type  | Picture |

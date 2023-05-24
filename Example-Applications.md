@@ -1,5 +1,11 @@
 
 ***
+# Common ASRC Setting  
+Every input signal is matched to DSP core processing fs which is converted by integrated ASRC.  
+![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/ASRC_Setting.gif?raw=true)
+
+
+***
 # Special Passthrough Project for Audio Measurement  
 ## Overview  
 This is a special implementation just for measuring performance.  No Volume control is available.

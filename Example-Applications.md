@@ -1,3 +1,5 @@
+### Note
+_All projects should be compiled with SigmaStudio 4.7_
 
 ***
 # Common ASRC Setting  

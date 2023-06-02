@@ -142,15 +142,23 @@ High-quality full-balance line driver OPA1632R is used for each Differential RCA
 The Following diagrams are examples of each configuration. 
 
 ### RCA Differential Output Configuration
+![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Differential-out%20Block%20Diagram2.gif?raw=true)  
 
 
 ### Balanced Header Output Configuration for XLR  Connector
+![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Blanced-out%20Block%20Diagram2.gif?raw=true)  
 
 
 
 ### Simple Unbalanced RCA-pin output configuration
+![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Unblanced-out%20Block%20Diagram2.gif?raw=true)  
+
+
+
 
 ## USB DAC Configuration
-A quad DAC Stereo output configuration is available. Two DAC's pair output signals are substituted by OPA1632R's Differential Input Stage. As a result of this connection, the Non-linearity of DAC will be compensated and the signal-to-noise ratio will be increased by 6dB! theologically.
+A quad DAC Stereo output configuration is available. Two DAC's pair output signals are substituted by OPA1632R's Differential Input Stage. As a result of this connection, the Non-linearity of DAC will be compensated and the signal-to-noise ratio will be increased by 6dB! theologically.  
+
+![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20QuadStereoDAC%20Block%20Diagram2.gif?raw=true)  
 
 

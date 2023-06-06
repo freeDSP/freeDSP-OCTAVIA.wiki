@@ -121,7 +121,7 @@ Two LED indicators are provided
 
 ![LED Indicator](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/LED-Indicators.png?raw=true) 
 
-MP6 and MP7 can control these LEDs. This was intended to use of Input Singal Indicator or Clipping Indicator.
+MP6 and MP7 can control these LEDs. This was intended to use of Input Singal Indicator or Near Clipping Indicator.
 
 
 # Output Section
@@ -129,7 +129,7 @@ MP6 and MP7 can control these LEDs. This was intended to use of Input Singal Ind
 TI's PCM5102A/PCM5101A/PCM5100A are available for the D/A conversion of Output Audio Sounds. You can select various output circuit configurations.
 
 ### Output Line Driver  
-This Line driver circuit can be configured as RCA-pin differential output, XLR-Balanced output.
+This Line driver circuit can be configured as RCA-pin differential output, XLR-Balanced output.  
 ![Line Driver](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Line%20Driver%20Block%20Diagram.gif?raw=true)  
 Channel 3 and 7 also can be configured to differential (x4 DACs) mode  
 

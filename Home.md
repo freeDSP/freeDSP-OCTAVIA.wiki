@@ -1,4 +1,4 @@
-![Image of FreeDSP OCTAVIA](hhttps://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v3_ParseView.jpg)
+![Image of FreeDSP OCTAVIA](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v3_ParseView.jpg)
 
 # Overview
 FreeDSP OCTAVIA was named comes from the Octal output features. This uses Analog Devices ADAU1452 or ADAU1466 DSP for Standalone Audio processing. An USBi-compatible programmer or TCPi via Raspberry-Pi's I2C port path is provided for DSP/EEPROM programing. The Raspberry-Pi is just an option, so if you do not need it, you can leave it and program the DSP/EEPROM via the USBi Connector.

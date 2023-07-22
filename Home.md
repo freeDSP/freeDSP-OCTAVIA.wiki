@@ -1,14 +1,13 @@
 ![Image of FreeDSP OCTAVIA](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v3_ParseView.jpg)
 
 # Overview
-FreeDSP OCTAVIA was named comes from the Octal output features. This uses Analog Devices ADAU1452 or ADAU1466 DSP for Standalone Audio processing. An USBi-compatible programmer or TCPi via Raspberry-Pi's I2C port path is provided for DSP/EEPROM programing. The Raspberry-Pi is just an option, so if you do not need it, you can leave it and program the DSP/EEPROM via the USBi Connector.
+The Octal output features inspired FreeDSP OCTAVIA to its name. This uses Analog Devices ADAU1452 or ADAU1466 DSP for Standalone Audio processing. An USBi-compatible programmer or TCPi via Raspberry-Pi's I2C port path is provided for DSP/EEPROM programming. The Raspberry-Pi is just an option, so if you do not need it, you can leave it and program the DSP/EEPROM via the USBi Connector.
 
 ## Output Sections:
 The output can configure the following types...
 * 8ch Balanced output for XLR-Connector
 * 8ch RCA-pin Differential Output
 * 8ch Unbalanced RCA-pin output
-* Duo-Differential Quad DAC Stereo mode
 
 ## Input section
  Various source capabilities are as follows...
@@ -30,14 +29,14 @@ DSP Related Features
 * LED source position indicator output header
 * DSP Reset button
 
-Power Supply Related Features
+Power Supply-Related Features
 * Common mode filtered Reverse voltage protection for Burrel DC Input
 * Restart/Shutdown button for Raspberry-Pi
 * Independent Power switch for Raspberry-Pi
 * Mains Power switch linked with Raspberry-Pi
 * R/G/B Power Status indicator LED
 
-USB Input Related Features
+USB Input-Related Features
 * DSD protection mute control for Amanero Combo384
 
 Raspberry-pi Related Features

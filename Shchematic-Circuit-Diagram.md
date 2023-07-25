@@ -130,13 +130,10 @@ TI's PCM5102A/PCM5101A/PCM5100A are available for the D/A conversion of Output A
 
 ### Output Line Driver  
 This Line driver circuit can be configured as RCA-pin differential output, XLR-Balanced output.  
-![Line Driver](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Line%20Driver%20Block%20Diagram.gif?raw=true)  
-Channel 3 and 7 also can be configured to differential (x4 DACs) mode  
+![Line Driver](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Combined-out%20Block%20Diagram.png?raw=true)  
 
 
 ### Defalut Configuration
-![DAC and Output](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DAC_Output.png?raw=true)
-
 High-quality full-balance line driver OPA1632R is used for each Differential RCA output or Balanced header output. Of course, you can bypass OPA1632R chip for the simple unbalanced output configuration. Each output has a power-on and Power-off muting circuit to eliminate pops during the main power transition.
 
 The Following diagrams are examples of each configuration. 
@@ -145,20 +142,8 @@ The Following diagrams are examples of each configuration.
 ![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Differential-out%20Block%20Diagram2.png?raw=true)  
 
 
-### Balanced Header Output Configuration for XLR  Connector
+### Balanced XLR and Differential RCA Header Output Configuration 
 ![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Blanced-out%20Block%20Diagram2.gif?raw=true)  
 
-
-
-### Simple Unbalanced RCA-pin output configuration
-![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Unblanced-out%20Block%20Diagram2.gif?raw=true)  
-
-
-
-
-## USB DAC Configuration
-A quad DAC Stereo output configuration is available. Two DAC's pair output signals are substituted by OPA1632R's Differential Input Stage. As a result of this connection, the Non-linearity of DAC will be compensated and the signal-to-noise ratio will be increased by 6dB! theologically.  
-
-![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20QuadStereoDAC%20Block%20Diagram2.gif?raw=true)  
 
 

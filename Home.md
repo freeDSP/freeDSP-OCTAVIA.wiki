@@ -16,7 +16,7 @@ The output can configure the following types...
 * Coaxial S/PDIF Digital Audio Input
 * Amanero Combo384 or compatible USB-I2S Input Slot
 * Raspberry-Pi 40pin I2S Audio and I2C Interface
-* Extra I2S Inout header for the future extension
+* Extra I2S Input header for the future extension
 
 ## Other Features:
 
@@ -40,8 +40,11 @@ USB Input-Related Features
 * DSD protection mute control for Amanero Combo384
 
 Raspberry-pi Related Features
+* On-board power supply for Raspberry-Pi.
+* Automatic enabled power-off delay feature for Raspberry-pi shutdown.
 * IR Remote sensor for Raspberry-Pi
-* On-board power supply for Raspberry-Pi with shutdown control
+* I2C pin header for external character display control.
+* FTDI USB-Serial Console Cable header.
 
 Continue to ...  
 -> [Schematic Design Page](https://github.com/freeDSP/freeDSP-OCTAVIA/wiki/Shchematic-Circuit-Diagram)  

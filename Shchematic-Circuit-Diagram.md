@@ -137,7 +137,7 @@ This Line driver circuit can be configured as RCA-pin differential output, XLR-B
 High-quality full-balance line driver OPA1632R is used for each Differential RCA output or Balanced header output. Of course, you can bypass OPA1632R chip for the simple unbalanced output configuration. Each output has a power-on and Power-off muting circuit to eliminate pops during the main power transition.
 
 ### Balanced-XLR and Differential-RCA Output Configuration
-![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP OCTAVIA Combined-out Block Diagram.png?raw=true)  
+![](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/main/SOURCES/Documents/Figures/DAC_Output.png)  
 
 ### Differential RCA Header Output Configuration 
 ![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Differential-out%20Block%20Diagram2.png?raw=true)  

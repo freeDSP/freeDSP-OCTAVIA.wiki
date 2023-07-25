@@ -130,7 +130,7 @@ TI's PCM5102A/PCM5101A/PCM5100A are available for the D/A conversion of Output A
 
 ### Output Line Driver  
 This Line driver circuit can be configured as RCA-pin differential output, XLR-Balanced output.  
-![Line Driver](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Combined-out%20Block%20Diagram.png?raw=true)  
+![Line Driver](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DAC_Output.png?raw=true)  
 
 
 ### Defalut Configuration

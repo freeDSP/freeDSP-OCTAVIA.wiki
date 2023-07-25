@@ -1,4 +1,6 @@
 **[FreeDSP OCTAVIA version 0.1 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/raw/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_0v1_Schematic.pdf)**
+**[FreeDSP OCTAVIA version 0.1 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/raw/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_0v3_Schematic-BW.pdf)**
+**[FreeDSP OCTAVIA version 0.1 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/raw/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_0v31_Schematic.pdf)**
 
 # Circuit Design  
 ## System Block Diagram  

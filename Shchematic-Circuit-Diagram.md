@@ -1,6 +1,6 @@
-**[FreeDSP OCTAVIA version 0.1 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v1_Schematic-BW.pdf)**  
-**[FreeDSP OCTAVIA version 0.2 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v2_Schematic-BW.pdf)**  
-**[FreeDSP OCTAVIA version 0.25 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v25_Schematic-BW.pdf)**  
+**[FreeDSP OCTAVIA version 0.1 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v1_Schematic_BW.pdf)**  
+**[FreeDSP OCTAVIA version 0.2 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v2_Schematic.pdf)**  
+**[FreeDSP OCTAVIA version 0.25 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v25_Schematic.pdf)**  
 **[FreeDSP OCTAVIA version 0.30 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v3_Schematic-BW.pdf)**  
 **[FreeDSP OCTAVIA version 0.31 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v31_Schematic.pdf)**  
 

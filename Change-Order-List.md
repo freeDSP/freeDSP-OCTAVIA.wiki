@@ -16,7 +16,7 @@ Here is an excellent choice.
 
 ### Circuit Changed
 * J13 pin1 net ("+5V" -> "+3.3V") Always on and decreases the position LED brightness
-* PCM5012A XSMT control circuit design had changed
+* PCM5012A XSMT control circuit design has changed
 * SW1, SW7 (PTS645V) for PCM5012A XSMT control circuit design had changed
 * J13 pin1 net ("+5V" -> "+3.3V") _Always on and decreases the position LED brightness_
 * Pinout of J8 changed (0V,VCC,SCL,SDA) _To fit the small OLED Display_  
@@ -46,5 +46,5 @@ Here is an excellent choice.
 # PCB design Change from ver0.2 to 0.3
 Version 0.3 Board Image  
 ![Version 0.3 Board TOp View](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v3_TopVIewPatterns.png)  
-Additional two internal layers are used for power distribution and signal return grounds.
- Separate channel pair layout and solid fill design to improve the channel separation performance.
+Additional two internal layers are used for power distribution and individual signal return grounds.
+ Separate channel pair layout and slit regional solid fill design will improve channel separation and decrease distortion performances.

@@ -46,4 +46,5 @@ Here is an excellent choice.
 # PCB design Change from ver0.2 to 0.3
 Version 0.3 Board Image  
 ![Version 0.3 Board TOp View](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v3_TopVIewPatterns.png)  
-Separate channel pair design to improve the channel separation performance.
+Additional two internal layers are used for power distribution and signal return grounds.
+ Separate channel pair layout and solid fill design to improve the channel separation performance.

@@ -2,7 +2,7 @@
 Version 0.2 Board Image  
 ![Version 0.2 Board TOp View](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v2_PCB-TOPVIEW.jpg?raw=true)
 
-### Recommended Wall Power Adaptor  
+### Recommended Wall Power Adapter  
 * Supply Voltage DC12V -> DC6.5V up to 9V (To reduce the heat radiation) The current of supply capacity requires 2A or More.  
 Here is an excellent choice.  
 
@@ -42,3 +42,8 @@ Here is an excellent choice.
 * U3, U7 (Thermal Relief Added)
 * D3 (Moved between SW2 and SW3)
 * C13 moved away from the heat source
+
+# PCB design Change from ver0.2 to 0.3
+Version 0.3 Board Image  
+![Version 0.3 Board TOp View](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v3_TopVIewPatterns.png)  
+Separate channel pair design to improve the channel separation performance.

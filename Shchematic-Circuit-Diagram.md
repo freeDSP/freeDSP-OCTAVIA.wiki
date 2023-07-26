@@ -1,6 +1,6 @@
-**[FreeDSP OCTAVIA version 0.1 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/raw/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_0v1_Schematic.pdf)**  
+**[FreeDSP OCTAVIA version 0.1 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v1_Schematic.pdf)**  
 **[FreeDSP OCTAVIA version 0.30 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v3_Schematic-BW.pdf)**  
-**[FreeDSP OCTAVIA version 0.31 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/raw/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_0v31_Schematic.pdf)**  
+**[FreeDSP OCTAVIA version 0.31 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v31_Schematic.pdf)**  
 
 # Circuit Design  
 ## System Block Diagram  
@@ -9,7 +9,7 @@
 ## Power Supply Section
 ![Powser Supply Block](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PSU.png?raw=true)
 
-This Board uses only a single-power voltage from DC 6.5V to 9V wall Adaptor supply. (2.1mm Center Pin Positive, minimum capacity required  2A for 9V, 3A for 6.5V-7.5V)
+This Board uses only a single-power voltage from DC 6.5V to 9V wall Adapter supply. (2.1mm Center Pin Positive, minimum capacity required  2A for 9V, 3A for 6.5V-7.5V)
 A power line choke FL1 has been provided to reduce the common mode noise effects. Q7 has provided reverse voltage protection. The power ON/OFF anti-pop mute driver circuit was controlled with the mains power switch SW2. The "MUTE" line drives a solid-state audio output muting circuits. SW3 is the dedicated power switch for the Raspberry-Pi. An U6 generates a timing of power-on-delay and shutdown-delay. this circuit controls U5 Raspberry-Pi +5V SMPS block.
 
 The Other Embedded power rails are as follows...
@@ -29,7 +29,7 @@ Indicates the power status of Raspberry-Pi and the Audio Muting functions.
 ## Raspberry-Pi 40P Slot
 ![Raspberry-Pi Slot](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_RaspberryPiSolot.png?raw=true)
 
-A debug header J4 for the serial console is provided. Use the TTL-232R-3V3 an FTDI USB-UART Cable for this purpose. GPIO17 or GPIO26 can detect the power switch SW3 and shutdown/restart button SW1 status. You need to implement a shutdown sequence when the ideal port is tied down to low. 
+A debug header J4 for the serial console is provided. Use the [TTL-232R-3V3 an FTDI USB-UART Cable](https://www.digikey.com/en/products/detail/ftdi-future-technology-devices-international-ltd/TTL-232R-3V3/1836393)  for this purpose. GPIO17 or GPIO26 can detect the power switch SW3 and shutdown/restart button SW1 status. You need to implement a shutdown sequence when the ideal port is tied down to low. 
 
 ### Raspberry-pi Power Contol Curicit
 A delay shutdown feature is provided. If you install a demon process of watching GPIO17 (or GPIO26) automatic shutdown feature will be available. After you shutdown the Raspberry-pi, you can restart it by pushing the SW1 pushbutton.

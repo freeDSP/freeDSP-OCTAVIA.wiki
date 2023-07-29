@@ -11,7 +11,7 @@
 ## Power Supply Section
 ![Powser Supply Block](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PSU.png?raw=true)
 
-This Board uses only a single-power voltage from DC 6.5V to 9V wall Adapter supply. (2.1mm Center Pin Positive, minimum capacity required  2A for 9V, 3A for 6.5V-7.5V)
+This Board uses only a single-power voltage from DC 6.5V to 9V wall Adapter supply. (2.1mm Center Pin Positive, minimum capacity required  2A for 9V, 3A for 6.5V-7.5V Using with Raspberry-Pi mk3 B+)
 A power line choke FL1 has been provided to reduce the common mode noise effects. Q7 has provided reverse voltage protection. The power ON/OFF anti-pop mute driver circuit was controlled with the mains power switch SW2. The "MUTE" line drives a solid-state audio output muting circuits. SW3 is the dedicated power switch for the Raspberry-Pi. An U6 generates a timing of power-on-delay and shutdown-delay. this circuit controls U5 Raspberry-Pi +5V SMPS block.
 
 The Other Embedded power rails are as follows...

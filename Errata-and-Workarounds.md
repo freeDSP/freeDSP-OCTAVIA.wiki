@@ -5,7 +5,7 @@
 _This modification increases the signal-to-noise ratio._  
 
 **Remove Q14 then Jumper between Gate and Drain**
-1. Remove Q14  
+1. Remove Q14 , R49 
 2. Solder the wire as follows.  
 ![0v33j_mod_Q14](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/c9f820d0-889a-40e1-940e-3f8b2605dab1)
 

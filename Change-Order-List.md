@@ -1,4 +1,4 @@
-# PCB design Change from ver0.2 to 1.00
+# PCB design Change from ver0.33j to 1.00
 Version 1.00 Board PCBA Image 
 ![FreeDSP_OCTAVIA_1v00_JLPCB-Confirming](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/fe6abf45-750b-4073-8c01-df4a0da402a9)
 * Change the RCA-pin jack from model MJ-518A to RCJ-2223. (Upside down of L/R)

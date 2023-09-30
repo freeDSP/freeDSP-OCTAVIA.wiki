@@ -1,9 +1,27 @@
+# PCB design Change from ver0.2 to 1.00
+Version 1.00 Board PCBA Image 
+![FreeDSP_OCTAVIA_1v00_JLPCB-Confirming](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/fe6abf45-750b-4073-8c01-df4a0da402a9)
+* Change the RCA-pin jack from model MJ-518A to RCJ-2223. (Upside down of L/R)
+* Fixed the muting logic control PCB trace at the USB position.
+* Add Connection Jumper R61 between the AGND and DGND. 
+
+
+# PCB design Change from ver0.2 to 0.33j
+Version 0.33j Board PCBA Image 
+<img width="993" alt="OCTAVIA_0v33_Board_lPCBA-Layout" src="https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/a96028d0-340d-4e5b-92af-7a56536a1030">
+* Change the Board Layers from 2 to 4.
+* Change the voltage regulator IC for Analog +5V and +3.3V rails(U3/U7 changed from AZ1117 to LM317)
+* Apply new Differential/Balanced Output Driver Circuit.
+* Add an Ele-Cap Near the positive power rail decoupling C13.
+* Changed the muting logic control design at the USB position.
+* Carefully re-designed PCB Analog part traces to increase the Audio performance.
+
 # PCB design Change from ver0.1 to 0.2
 Version 0.2 Board Image  
 ![Version 0.2 Board TOp View](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v2_PCB-TOPVIEW.jpg?raw=true)
 
 ### Recommended Wall Power Adapter  
-* Supply Voltage DC12V -> DC6.5V up to 9V (To reduce the heat radiation) The current of supply capacity requires 2A or More.  
+* Recommended Supply Voltage from DC12V to 7.5V (DC6.5V can be up to 9V, Lower is better to reduce the heat radiation) The consuming current of supply capacity requires 2A or More. (At least 1A or more is required even if without using Raspberry-pi)
 Here is an excellent choice.  
 
 ![](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/25d7f4938b86c9b216145cdb893859bd2877fd9a/SOURCES/Documents/Figures/%E3%82%B5%E3%82%AF%E3%83%AB%E8%A3%BD7v5%E3%82%A2%E3%82%BF%E3%82%99%E3%83%95%E3%82%9A%E3%82%BF2.jpg)

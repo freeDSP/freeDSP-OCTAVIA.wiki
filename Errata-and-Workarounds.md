@@ -1,3 +1,21 @@
+# Board Version 0.33j
+**Add Jumper between AND and DGND**
+- Connect the following points.
+![Connect the AGND-DGND]()
+
+**Remove Q14 then Jumper between Gate and Drain**
+1. Remove Q14
+2. Solder the wire as follows.
+![After Modification Q14]()
+
+**Change the values**
+- R74 change from 4.7kΩ to 100kΩ
+- R76 change from 560Ω to 1.2kΩ
+
+**Add Capacitor**
+- Connect the 10uF on SW2(DSP RESET BUTTON)
+
+
 # Board Version 0.1
 * **Reverse the Diode D21**  
  Temporary workaround for power-on DSP reset action.  

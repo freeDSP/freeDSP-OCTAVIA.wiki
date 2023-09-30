@@ -2,7 +2,7 @@
 **Add Jumper between AGND and DGND**
 - Connect the following points.  
 ![0v33j_mod_AGNN-DGND](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/49f829d8-62fd-485d-9f80-e48dc1b363e0)  
-This modification increases the signal-to-noise ratio.  
+_This modification increases the signal-to-noise ratio._  
 
 **Remove Q14 then Jumper between Gate and Drain**
 1. Remove Q14  

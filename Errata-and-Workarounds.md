@@ -1,21 +1,28 @@
 # Board Version 0.33j
-**Add Jumper between AND and DGND**
-- Connect the following points.
-![Connect the AGND-DGND]()
+**Add Jumper between AGND and DGND**
+- Connect the following points.  
+![0v33j_mod_AGNN-DGND](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/49f829d8-62fd-485d-9f80-e48dc1b363e0)
 
 **Remove Q14 then Jumper between Gate and Drain**
-1. Remove Q14
-2. Solder the wire as follows.
-![After Modification Q14]()
+1. Remove Q14  
+2. Solder the wire as follows.  
+![0v33j_mod_Q14](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/c9f820d0-889a-40e1-940e-3f8b2605dab1)
 
 **Change the values**
-- R74 change from 4.7kΩ to 100kΩ
-- R76 change from 560Ω to 1.2kΩ
-
-**Add Capacitor**
-- Connect the 10uF on SW2(DSP RESET BUTTON)
+- R76 change from 560Ω to 1.2kΩ  
+- R74 change from 4.7kΩ to 100kΩ  
+![0v33j_mod_R74_R76](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/fad759f1-a3cb-4a8c-a6d1-40d880264d29)
 
 
+**Add Capacitor on DSPRESET**
+- Connect the 10uF on SW2(DSP RESET BUTTON)  
+![0v33j_mod_SW7](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/4b4e3ad2-7b01-4df0-8dbb-856762a14346)  
+or mount the 10uF capacitor beside the D21 anode and the DGND plane.     
+![0v33j_mod_D21](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/1fa71107-fb47-41bd-b541-97790f5e3875)
+
+  
+  
+#
 # Board Version 0.1
 * **Reverse the Diode D21**  
  Temporary workaround for power-on DSP reset action.  
@@ -32,7 +39,7 @@
 ![Heatsink Added](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/HeatsinkAdded_U3U7.jpg?raw=true)
 
 * **R7, R33 Change the Value to 3.3k ohms**  
- Expand the working supply voltage range from 6.5V to 12V. If you use power supply voltage less than 9V, you don't need to add a heatsink on the U3/U7.  
+ Expand the working supply voltage range from 6.5V to 12V. If you use the power supply voltage less than 9V, you don't need to add a heatsink on the U3/U7.  
 ![Changed R7, R33](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Changed_R7_R33.jpg?raw=true)  
 
 * **R76 Change the value to 330R**  

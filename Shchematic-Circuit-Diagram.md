@@ -3,22 +3,32 @@
 **[FreeDSP OCTAVIA version 0.25 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v25_Schematic.pdf)**（2 Layers PCB)  
 **[FreeDSP OCTAVIA version 0.30 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v3_Schematic-BW.pdf)**（4 Layers PCB version)  
 **[FreeDSP OCTAVIA version 0.31 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v31_Schematic.pdf)**（4 Layers PCB version)  
+**[FreeDSP OCTAVIA version 0.33J Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_0v33j_SchematicFixed20230928.pdf)** （4 Layers PCB version)  
+**[FreeDSP OCTAVIA version 1.00 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_1v00_Schematic.pdf)**  (Final Relase)  
 
+
+***
 # Circuit Design  
 ## System Block Diagram  
 ![FreeDSP OCTAVIA Block Diagram](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Main%20Block%20Diagram.gif?raw=true)
 
 ## Power Supply Section
-![Powser Supply Block](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PSU.png?raw=true)
-
-This Board uses only a single-power voltage from DC 6.5V to 9V wall Adapter supply. (2.1mm Center Pin Positive, minimum capacity required  2A for 9V, 3A for 6.5V-7.5V Using with Raspberry-Pi mk3 B+)
-A power line choke FL1 has been provided to reduce the common mode noise effects. Q7 has provided reverse voltage protection. The power ON/OFF anti-pop mute driver circuit was controlled with the mains power switch SW2. The "MUTE" line drives a solid-state audio output muting circuits. SW3 is the dedicated power switch for the Raspberry-Pi. An U6 generates a timing of power-on-delay and shutdown-delay. this circuit controls U5 Raspberry-Pi +5V SMPS block.
-
-The Other Embedded power rails are as follows...
+The Embedded power rails are as follows...  
+* U5 for Raspberry-pi +5V SMPS
 * IC1 for Digital block +3.3V SMPS
 * U3 as an Analog +5V series regulator
 * U7 as an Analog +3.3V series regulator
-* U8 SMPS for -5V negative power supply
+* U8 SMPS for -5V negative power supply  
+
+![LM317 version PSU](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PSU2.png?raw=true)  
+
+
+This Board uses only a single-power voltage from DC 6.5V to 9V wall Adapter supply. (2.1mm Center Pin Positive, minimum capacity required  2A for 9V, 3A for 6.5V-7.5V Using with Raspberry-Pi mk3 B+)
+A power line choke FL1 has been provided to reduce the common mode noise effects. Q7 has provided reverse voltage protection. The power ON/OFF anti-pop mute driver circuit was controlled with the mains power switch SW2. The "MUTE" line drives a solid-state audio output muting circuits. SW3 is the dedicated power switch for the Raspberry-Pi.  U6 generates a timing of power-on-delay and shutdown-delay. this circuit controls U5 Raspberry-Pi +5V SMPS block.
+
+Up to version 0.30, the series regulator chip AZ1117 compatible AMS1117 was used for U3/U7.  
+![Powser Supply Block](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/Block_PSU.png?raw=true)
+ 
 
 ### Power Status Indicator
 Indicates the power status of Raspberry-Pi and the Audio Muting functions.
@@ -145,7 +155,3 @@ High-quality full-balance line driver OPA1632R is used for each Differential RCA
 
 ### Differential RCA Header Output Configuration 
 ![](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP%20OCTAVIA%20Differential-out%20Block%20Diagram2.png?raw=true)  
-
-
-
-

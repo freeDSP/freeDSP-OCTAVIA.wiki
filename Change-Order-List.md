@@ -10,11 +10,18 @@ Version 1.00 Board PCBA Image
 Version 0.33j Board PCBA Image 
 <img width="993" alt="OCTAVIA_0v33_Board_lPCBA-Layout" src="https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/a96028d0-340d-4e5b-92af-7a56536a1030">
 * Change the Board Layers from 2 to 4.
-* Change the voltage regulator IC for Analog +5V and +3.3V rails(U3/U7 changed from AZ1117 to LM317)
+* Change the voltage regulator IC for Analog +5V and +3.3V rails(U3/U7 changed from AZ1117 to LM317)  
+  **_Heaksink is not required anymore even if using the 9V Power Supply._**
 * Apply new Differential/Balanced Output Driver Circuit.
 * Add an Ele-Cap Near the positive power rail decoupling C13.
 * Changed the muting logic control design at the USB position.
 * Carefully re-designed PCB Analog part traces to increase the Audio performance.
+
+# PCB design Change from ver0.2 to 0.3
+Version 0.3 Board Image  
+![Version 0.3 Board TOp View](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v3_TopVIewPatterns.png)  
+Additional two internal layers are used for power distribution and individual signal return grounds.
+ Separate channel pair layout and slit regional solid fill design will improve channel separation and decrease distortion performances.  
 
 # PCB design Change from ver0.1 to 0.2
 Version 0.2 Board Image  
@@ -61,8 +68,3 @@ Here is an excellent choice.
 * D3 (Moved between SW2 and SW3)
 * C13 moved away from the heat source
 
-# PCB design Change from ver0.2 to 0.3
-Version 0.3 Board Image  
-![Version 0.3 Board TOp View](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v3_TopVIewPatterns.png)  
-Additional two internal layers are used for power distribution and individual signal return grounds.
- Separate channel pair layout and slit regional solid fill design will improve channel separation and decrease distortion performances.

@@ -1,3 +1,6 @@
+# PCB design Change from ver1.00 to 1.01  
+* Fixed value and JLPCB part# of R57, and R59.
+
 # PCB design Change from ver0.33j to 1.00
 Version 1.00 Board PCBA Image 
 ![FreeDSP_OCTAVIA_1v00_JLPCB-Confirming](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/fe6abf45-750b-4073-8c01-df4a0da402a9)

@@ -1,5 +1,6 @@
-# PCB design Change from ver1.00 to 1.01  
+# Parts Value Change from ver1.00 to 1.01  
 * Fixed value and JLPCB part# of R57, and R59.
+* No Gerber/Drill/Placement Data Changes.  
 
 # PCB design Change from ver0.33j to 1.00
 Version 1.00 Board PCBA Image 

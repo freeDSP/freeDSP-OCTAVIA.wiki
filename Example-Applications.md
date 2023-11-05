@@ -125,7 +125,7 @@ Each band output has its gain & delay trimming controls.
 
 
 
-1. 
+
 ***
 
 # 3way Crossover Channel Divider with Delay Control
@@ -170,3 +170,56 @@ Woofer's gain and delay time are fixed. Midrange and Tweeter have their gain and
 
 ### SigmaStudio Project File
 [https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DDSP-OCTAVIA_3wayCDSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj)
+
+  
+
+
+
+***
+
+# Eletric Guitar Amplifier Simulator with Play Along Feature
+## Overview 
+
+This project This was inherited from [](https://ez.analog.com/dsp/sigmadsp/f/q-a/65752/convolution-reverb-on-sigmadsp).
+Some additional features are added. 
+
+### Sampling Rate
+48kHz  
+
+### Controls
+* Master Volume (AUX0)
+* Gain Control (AUX1) 
+* Chorus Effect (AUX2)  
+* Reverb Volume (AUX3)    
+* Guitar Sound Level (AUX4)  
+
+### Guitar Input Level Indicators
+* LED(Red) -0.45dB FS
+* LED(Green) -26dB FS
+
+### Input Sources
+* Raspberry-pi
+* Amanero Combo384 or Compatibles
+* S/PDIF Coax
+* S/PDIF Optical
+* RCA Analog for Electric Guitar (Better to add J-FET Source-Follower buffer or equivalent)
+
+
+### Output
+
+* 0/1 Full Range Analog
+* S/PDIF Optical (Full Range)
+
+### Features
+* Drive Gain Control
+* NoiseGate
+* Chorus Effect Volume
+* Reverb Volume
+* Cabinet Impulse Response
+* Additional pre EQ
+
+## Schematic Diagram
+![Electric Guitar Amplifier Simulator SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/GuitarPlayAlongSchematic.gif?raw=true)
+
+### SigmaStudio Project File
+-> https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_DistortionGuitarPlayAlong_IR.zip

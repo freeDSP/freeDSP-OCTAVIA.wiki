@@ -177,7 +177,7 @@ Woofer's gain and delay time are fixed. Midrange and Tweeter have their gain and
 
 ***
 
-# Eletric Guitar Amplifier Simulator with Play Along Feature
+# Electric Guitar Amplifier Simulator with Play Along Feature
 ## Overview 
 
 This project was inherited from [Stephan Moeller's VLOG](https://ez.analog.com/dsp/sigmadsp/f/q-a/112390/distortion-for-guitar-programmed-on-a-sigma-dsp-adau1452)](https://ez.analog.com/dsp/sigmadsp/f/q-a/112390/distortion-for-guitar-programmed-on-a-sigma-dsp-adau1452).
@@ -216,7 +216,7 @@ Some additional features are added.
 * Chorus Effect Volume
 * Reverb Volume
 * Cabinet Impulse Response
-* Additional pre EQ
+* Additional pre-EQ
 
 ## Schematic Diagram
 ![Electric Guitar Amplifier Simulator SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/GuitarPlayAlongSchematic.gif?raw=true)

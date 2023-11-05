@@ -180,7 +180,7 @@ Woofer's gain and delay time are fixed. Midrange and Tweeter have their gain and
 # Eletric Guitar Amplifier Simulator with Play Along Feature
 ## Overview 
 
-This project This was inherited from [](https://ez.analog.com/dsp/sigmadsp/f/q-a/65752/convolution-reverb-on-sigmadsp).
+This project was inherited from [Stephan Moeller's VLOG](https://ez.analog.com/dsp/sigmadsp/f/q-a/65752/convolution-reverb-on-sigmadsp)](https://ez.analog.com/dsp/sigmadsp/f/q-a/65752/convolution-reverb-on-sigmadsp).
 Some additional features are added. 
 
 ### Sampling Rate

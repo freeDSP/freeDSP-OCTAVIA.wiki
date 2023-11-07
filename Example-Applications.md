@@ -215,7 +215,7 @@ Some additional features are added.
 * NoiseGate
 * Chorus Effect Volume
 * Reverb Volume
-* Cabinet Impulse Response
+* Cabinet Impulse Response (some variation xxxx.txt IR Data file attached)
 * Additional pre-EQ
 
 ## Schematic Diagram
@@ -226,3 +226,4 @@ Some additional features are added.
 
 ### IMPULSE RESPONSE DATA
 -> https://redwirez.com/pages/the-marshall-1960a-ir-pack
+![IR Image](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/IR_Image.png?raw=true)

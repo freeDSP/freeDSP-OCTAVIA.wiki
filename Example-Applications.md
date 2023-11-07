@@ -202,7 +202,7 @@ Some additional features are added.
 * Amanero Combo384 or Compatibles
 * S/PDIF Coax
 * S/PDIF Optical
-* RCA Analog for Electric Guitar (Better to add J-FET Source-Follower buffer or equivalent)
+* RCA Analog for Electric Guitar (Better to add J-FET Source-Follower buffer or Hi-Z input equivalent)
 
 
 ### Output

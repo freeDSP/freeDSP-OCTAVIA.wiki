@@ -224,6 +224,6 @@ Some additional features are added.
 ### SigmaStudio Project File
 -> https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_DistortionGuitarPlayAlong_IR.zip
 
-### IMPULSE RESPONSE DATA
+### IMPULSE RESPONSE DATA Source
 -> https://redwirez.com/pages/the-marshall-1960a-ir-pack
 ![IR Image](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/IR_Image.png?raw=true)

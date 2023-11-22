@@ -1,5 +1,6 @@
 ### Note
-_All projects should be compiled with SigmaStudio 4.7_
+_All projects should be compiled with SigmaStudio 4.7_  
+Some of the cases need to reload the SourceLUT.TXT into the LookupTable 1 Block.  
 
 ***
 # Common ASRC Setting  

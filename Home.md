@@ -28,6 +28,7 @@ DSP Related Features
 * 4 steps + 1 mute level control Rotary switched Voltage Source for Input source selection
 * LED source position indicator output header
 * DSP Reset button
+* YORK-ready design (from version 1.1)
 
 Power Supply-Related Features
 * Common mode filtered Reverse voltage protection for Burrel DC Input

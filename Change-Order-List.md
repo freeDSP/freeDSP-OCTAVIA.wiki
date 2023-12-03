@@ -1,3 +1,12 @@
+# PCB Design Change from ver1.00 to 1.1 
+* Modify the land of FL1 as ACM9070.
+* Add an optional feature for the "YORK" USB Audio/I2C Interface module.  
+![I2C_selectSchematic](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/5e7ca850-f62d-49a9-8813-c44fb3c82dbf)  
+  
+![I2C_SelectJumper](https://github.com/freeDSP/freeDSP-OCTAVIA/assets/49838040/01b2932f-918a-4f0c-af50-3efe71b8b6df)  
+  The YORK module will work as a USB-I2S Audio interface and USBi. It's a physically compatible-sized board as Amanero Combo384.
+
+
 # Parts Value Change from ver1.00 to 1.01  
 * Fixed value and JLPCB part# of R57, and R59.
 * No Gerber/Drill/Placement Data Changes.  

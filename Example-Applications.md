@@ -214,7 +214,7 @@ Woofer, midrange, and Tweeter output have delay time control and Left/Right Bala
 * Response compensation EQ (on Each Output)
 
 ## Schematic Diagram
-![3way Crossover SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/OCTAVIA_3wayp1_1k9_9K6_EQ_BalanceTimeAdj.png?raw=true)
+![3way Crossover SigmaStudio Schematic](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/main/SOURCES/Documents/Figures/OCTAVIA_3wayp1_1k9_9K6_EQ_BalanceTimeAdj.png)
 
 ### SigmaStudio Project File
 [https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_3wayp1_1k9_9K6_EQ_BalanceTimeAdj.dspprojj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_3wayp1_1k9_9K6_EQ_BalanceTimeAdj.dspproj)

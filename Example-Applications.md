@@ -173,6 +173,55 @@ Woofer's gain and delay time are fixed. Midrange and Tweeter have their gain and
 [https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DDSP-OCTAVIA_3wayCDSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj)
 
   
+***
+
+# 3way Crossover Channel Divider Delay-Time & Balance Control with EQ on Each Output
+## Overview 
+
+This project divides stereo input sources into LF, MF, and HF output. Additional Full-Range output is provided. 
+All output has fixed EQ capabilities.
+Woofer, midrange, and Tweeter output have delay time control and Left/Right Balance Control.
+
+### Sampling Rate
+96kHz  
+
+### Controls
+* Master Volume (AUX0)
+* Woofer Delay Time Trim (AUX1) _max 64 samples_ 
+* Midrange Gain Trim (AUX2)  _max 64 samples_ 
+* Tweeter Delay Time Trim (AUX3)  _max 64 samples_  
+* Left/Right Balance Contol  (AUX4)  
+
+### Indicators
+* LED(Red) -0.45dB FS
+* LED(Green) -26dB FS
+
+### Input Sources
+* Raspberry-pi
+* Amanero Combo384 or Compatibles
+* S/PDIF Coax
+* S/PDIF Optical
+* RCA Analog
+
+### Output
+* 40/41 Tweeter (9.6kHz HPF, 48dB/oct, Linkwitz-Riley)
+* 32/33 MidRange (BPF, 48dB/oct, Linkwitz-Riley)
+* 16/17 Wooffer (1.9kHz LPF, 48dB/oct, Linkwitz-Riley)
+* 0/1 Full Range Analog
+* S/PDIF Optical (Full Range)
+
+### Features
+* Response compensation EQ (on Each Output)
+
+## Schematic Diagram
+![3way Crossover SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/OCTAVIA_3wayp1_1k9_9K6_EQ_BalanceTimeAdj.png?raw=true)
+
+### SigmaStudio Project File
+[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_3wayp1_1k9_9K6_EQ_BalanceTimeAdj.dspprojj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_3wayp1_1k9_9K6_EQ_BalanceTimeAdj.dspproj)
+
+  
+
+
 
 
 

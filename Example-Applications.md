@@ -272,6 +272,7 @@ Some additional features are added.
 ![Electric Guitar Amplifier Simulator SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/GuitarPlayAlongSchematic.gif?raw=true)
 
 ### SigmaStudio Project File
+-> https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_DistortionGuitarPlayAlong_IR_2.dspproj  
 -> https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_DistortionGuitarPlayAlong_IR.zip
 
 ### IMPULSE RESPONSE DATA Source

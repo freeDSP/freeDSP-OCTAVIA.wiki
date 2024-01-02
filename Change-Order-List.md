@@ -1,3 +1,9 @@
+# PCB Design Change from ver1.1 to 1.2 
+* Modify the board type conversion method. (Easily convert from Differential Output to Standard version(Unbal))
+* Changed D4 connection point. (Ease for I2C header debugging)
+* Add an AGND fill plane on the bottom layer.
+* No functional change from ver1.1
+
 # PCB Design Change from ver1.00 to 1.1 
 * Modify the land of FL1 as ACM9070.
 * Add an optional feature for the "YORK" USB Audio/I2C Interface module.  

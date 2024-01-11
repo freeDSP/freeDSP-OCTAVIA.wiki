@@ -5,6 +5,8 @@
 **[FreeDSP OCTAVIA version 0.31 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/FreeDSP_OCTAVIA_0v31_Schematic.pdf)**（4 Layers PCB version)  
 **[FreeDSP OCTAVIA version 0.33J Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_0v33j_SchematicFixed20230928.pdf)** （4 Layers PCB version)  
 **[FreeDSP OCTAVIA version 1.00 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_1v00_Schematic.pdf)**  (Final Relase)  
+**[FreeDSP OCTAVIA version 1.1 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_1v1_Schematic.pdf)**  (Fixed ACM9070 Footprint design)  
+**[FreeDSP OCTAVIA version 1.2 Schematic PDF](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/kiCAD/FreeDSP_OCTAVIA_1v2_Schematic.pdf)**  (Beta Relase for YORK ready design)  
 
 
 ***

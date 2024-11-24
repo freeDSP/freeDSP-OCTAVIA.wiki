@@ -1,5 +1,5 @@
-# For All Version Boards
-**Remove C24 or Change to 100pF **  
+# For All Version Boards  
+**Remove C24 or Change to 100pF**  
 To improve the DVDD stability. This modification is recommended for all versions of FreeDSP OCTAVIA.
 ![Removed C24](https://raw.githubusercontent.com/freeDSP/freeDSP-OCTAVIA/b5518008a602f30be5c252e764e67ffb7d01966c/SOURCES/Documents/Figures/C24Removed.jpg)  
 After this modification, DVDD voltage ripple will reduce as below.  

@@ -7,7 +7,11 @@ The Octal output features inspired FreeDSP OCTAVIA to its name. This uses Analog
 The output can configure the following types...
 * 8ch Balanced output for XLR-Connector
 * 8ch RCA-pin Differential Output
-* 8ch Unbalanced RCA-pin output
+* 8ch Unbalanced RCA-pin output  
+
+Example Measured Optical S/PDIF Input to CH2 Analog Output Audio Performance (ver0.33j Board)
+<img width="862" alt="DIstortion_SPDIF-Ch2" src="https://github.com/user-attachments/assets/fc991e36-f6ee-40b2-bb48-0da1a4155aa7" />
+
 
 ## Input section
  Various source capabilities are as follows...

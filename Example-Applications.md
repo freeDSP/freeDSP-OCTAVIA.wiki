@@ -222,7 +222,7 @@ Woofer, midrange, and Tweeter output have delay time control and Left/Right Bala
   
 ***
 
-# 3way Crossover Channel Divider 8th Order Variable Crossover Frequency with Balance and Tweeter Delay-Time Control
+# 48dB/octave 3way Crossover Channel Divider 8th Order Variable Crossover Frequency with Balance and Tweeter Delay-Time Control
 ## Overview 
 
 This project divides stereo input sources into LF, MF, and HF outputs and provides an additional Full-Range output. 

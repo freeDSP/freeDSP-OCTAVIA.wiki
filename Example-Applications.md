@@ -226,7 +226,7 @@ Woofer, midrange, and Tweeter output have delay time control and Left/Right Bala
 ## Overview 
 
 This project divides stereo input sources into LF, MF, and HF outputs and provides an additional Full-Range output. 
-The Mid-Low and High-Mid Filter cutoff frequencies can be changed with pots. The cut-off slopes are 48dB/oct.
+The Mid-Low and High-Mid Filter cutoff frequencies can be changed with pots. The cut-off slopes are LR8 48dB/oct.
 crossover frequency can be change between 50Hz to 5kHz(LF/MF Out), 120Hz to 12kHz(MF/HF out). At the center frequency response is like this as below.
 ![OCTAVIA_VariCross_CentePos_Response](https://github.com/user-attachments/assets/afb1dee1-407e-4632-b1a1-ae78820429dd)  
 You might be better to use detent pots or rotary-switches selectable voltage-divider for the frequency control.

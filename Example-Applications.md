@@ -269,7 +269,7 @@ Tweeter output has delay time control, and Left/Right Balance Control is provide
 ![3way Vari-Freq LR8 Crossover SigmaStudio Schematic]()
 
 ### SigmaStudio Project File
-[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTA_3way_Balance_Sweep-Cross_TW-Delay.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTA_3way_Balance_Sweep-Cross_TW-Delay.dspproj)
+[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_LR8_3way_Balance_Sweep-Cross_TW-Delay_Improvrd.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_LR8_3way_Balance_Sweep-Cross_TW-Delay_Improvrd.dspproj)
 
   
 

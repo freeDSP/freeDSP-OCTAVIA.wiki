@@ -170,17 +170,17 @@ Woofer's gain and delay time are fixed. Midrange and Tweeter have their gain and
 ![3way Crossover SigmaStudio Schematic](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/Documents/Figures/DSP-OCTAVIA_3wayCrossover_DelayTrim.gif)
 
 ### SigmaStudio Project File
-[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DDSP-OCTAVIA_3wayCDSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj)
-
+[https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DDSP-OCTAVIA_3wayCDSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/DSP-OCTAVIA_3wayCrossover_DelayTrim.dspproj)  
+  
   
 ***
 
-# 3way Crossover Channel Divider Delay-Time & Balance Control with EQ on Each Output
+# LR8 3way Crossover Channel Divider Delay-Time & Balance Control with EQ on Each Output
 ## Overview 
 
 This project divides stereo input sources into LF, MF, and HF output. Additional Full-Range output is provided. 
 All output has fixed EQ capabilities.
-Woofer, midrange, and Tweeter output have delay time control and Left/Right Balance Control.
+Woofer, midrange, and tweeter outputs have delay time control and Left/Right Balance Control.
 
 ### Sampling Rate
 96kHz  
@@ -190,7 +190,7 @@ Woofer, midrange, and Tweeter output have delay time control and Left/Right Bala
 * Woofer Delay Time Trim (AUX1) _max 64 samples_ 
 * Midrange Gain Trim (AUX2)  _max 64 samples_ 
 * Tweeter Delay Time Trim (AUX3)  _max 64 samples_  
-* Left/Right Balance Contol  (AUX4)  
+* Left/Right Balance Control (AUX4)  
 
 ### Indicators
 * LED(Red) -0.45dB FS
@@ -222,14 +222,14 @@ Woofer, midrange, and Tweeter output have delay time control and Left/Right Bala
   
 ***
 
-# 48dB/octave 3way Crossover Channel Divider 8th Order Variable Crossover Frequency with Balance and Tweeter Delay-Time Control
+# LR8 48dB/octave 3-way Crossover Channel Divider 8th Order Variable Crossover Frequency with Balance and Tweeter Delay-Time Control
 ## Overview 
 
 This project divides stereo input sources into LF, MF, and HF outputs and provides an additional Full-Range output. 
 The Mid-Low and High-Mid Filter cutoff frequencies can be changed with pots. The cut-off slopes are LR8 48dB/oct.
 crossover frequency can be change between 50Hz to 5kHz(LF/MF Out), 120Hz to 12kHz(MF/HF out). At the center frequency response is like this as below.
 ![OCTAVIA_VariCross_CentePos_Response](https://github.com/user-attachments/assets/afb1dee1-407e-4632-b1a1-ae78820429dd)  
-You might be better to use detent pots or rotary-switches selectable voltage-divider for the frequency control.
+You might be better to use detent pots or rotary switches selectable voltage-divider for the frequency control.
 
 Tweeter output has delay time control, and Left/Right Balance Control is provided. 
 
@@ -265,8 +265,21 @@ Tweeter output has delay time control, and Left/Right Balance Control is provide
 ### Features
 * Response compensation Parametric EQ(in SigmaStudio Schematic, Low-end and Buffle-Step Compensation)
 
-## Schematic Diagram
-![3way Vari-Freq LR8 Crossover SigmaStudio Schematic]()
+## Schematic Diagram  
+3way Vari-Freq LR8 Crossover SigmaStudio Schematic （Higherarchie Root)  
+<img width="887" alt="スクリーンショット 2025-05-04 5 04 23" src="https://github.com/user-attachments/assets/7dde15e7-37e7-4c5c-8a25-504b47db3794" />  
+  
+Level Indicator Part  
+<img width="432" alt="スクリーンショット 2025-05-04 5 12 43" src="https://github.com/user-attachments/assets/da4789c8-d208-4617-8ad2-715f481d4c02" />  
+  
+Linkwitz-Reily 8th order Crossover Part  
+<img width="803" alt="スクリーンショット 2025-05-04 5 14 32" src="https://github.com/user-attachments/assets/ec6e402c-9696-4a82-8407-0663030fae9f" />  
+  
+Master Volume Part  (1/2)  
+<img width="239" alt="スクリーンショット 2025-05-04 5 15 56" src="https://github.com/user-attachments/assets/6c324f6f-844c-426b-b463-6a486a9451af" />
+
+
+
 
 ### SigmaStudio Project File
 [https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_LR8_3way_Balance_Sweep-Cross_TW-Delay_Improvrd.dspproj](https://github.com/freeDSP/freeDSP-OCTAVIA/blob/main/SOURCES/SigmaStudioProj/OCTAVIA_LR8_3way_Balance_Sweep-Cross_TW-Delay_Improvrd.dspproj)
